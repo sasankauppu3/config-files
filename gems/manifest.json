@@ -1,6 +1,6 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.2.1",
+ "version": "1.3.0",
  "name": "Deepu Gems",
  "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every Friday.",
  "resources": [
@@ -17,6 +17,11 @@
    "type": "movie",
    "id": "weekend-picks",
    "name": "🍿 Weekend Picks"
+  },
+  {
+   "type": "movie",
+   "id": "hindi-new-ott",
+   "name": "🆕 Hindi New on OTT"
   },
   {
    "type": "movie",
