@@ -1,6 +1,6 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.1.1",
+ "version": "1.1.2",
  "name": "Deepu Gems",
  "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every 10 days.",
  "resources": [
@@ -21,37 +21,37 @@
   {
    "type": "movie",
    "id": "hindi-hidden-gems",
-   "name": "🔵💎 Hindi Hidden Gems"
+   "name": "💎 Hindi Hidden Gems"
   },
   {
    "type": "movie",
    "id": "hindi-comfort-gems",
-   "name": "🔵🛋️ Hindi Comfort Gems"
+   "name": "🛋️ Hindi Comfort Gems"
   },
   {
    "type": "movie",
    "id": "telugu-hidden-gems",
-   "name": "🟠💎 Telugu Hidden Gems"
+   "name": "💎 Telugu Hidden Gems"
   },
   {
    "type": "movie",
    "id": "telugu-comfort-gems",
-   "name": "🟠🛋️ Telugu Comfort Gems"
+   "name": "🛋️ Telugu Comfort Gems"
   },
   {
    "type": "movie",
    "id": "english-hidden-gems",
-   "name": "🟣💎 English Hidden Gems"
+   "name": "💎 English Hidden Gems"
   },
   {
    "type": "movie",
    "id": "english-comfort-gems",
-   "name": "🟣🛋️ English Comfort Gems"
+   "name": "🛋️ English Comfort Gems"
   },
   {
    "type": "movie",
    "id": "telugu-dubbed-gems",
-   "name": "🟠🎙️ Telugu Dubbed Gems"
+   "name": "🎙️ Telugu Dubbed Gems"
   },
   {
    "type": "movie",
@@ -61,17 +61,17 @@
   {
    "type": "movie",
    "id": "telugu-essentials",
-   "name": "🟠🏆 Telugu All-Time Essentials"
+   "name": "🏆 Telugu All-Time Essentials"
   },
   {
    "type": "movie",
    "id": "hindi-essentials",
-   "name": "🔵🏆 Hindi All-Time Essentials"
+   "name": "🏆 Hindi All-Time Essentials"
   },
   {
    "type": "movie",
    "id": "english-essentials",
-   "name": "🟣🏆 English All-Time Essentials"
+   "name": "🏆 English All-Time Essentials"
   }
  ],
  "behaviorHints": {
