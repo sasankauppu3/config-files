@@ -1,6 +1,6 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.0.0",
+ "version": "1.1.0",
  "name": "Deepu Gems",
  "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every 10 days.",
  "resources": [
@@ -13,6 +13,11 @@
   "tt"
  ],
  "catalogs": [
+  {
+   "type": "movie",
+   "id": "weekend-picks",
+   "name": "Weekend Picks"
+  },
   {
    "type": "movie",
    "id": "hindi-hidden-gems",
@@ -52,6 +57,21 @@
    "type": "movie",
    "id": "international-cinema-english-dubbed",
    "name": "International Cinema (English Dubbed)"
+  },
+  {
+   "type": "movie",
+   "id": "telugu-essentials",
+   "name": "Telugu All-Time Essentials"
+  },
+  {
+   "type": "movie",
+   "id": "hindi-essentials",
+   "name": "Hindi All-Time Essentials"
+  },
+  {
+   "type": "movie",
+   "id": "english-essentials",
+   "name": "English All-Time Essentials"
   }
  ],
  "behaviorHints": {
