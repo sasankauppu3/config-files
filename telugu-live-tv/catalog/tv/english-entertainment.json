@@ -1,0 +1,356 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_cdn_ch_xx_national-geographic",
+   "type": "tv",
+   "name": "National Geographic",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fnational-geographic-ar.png&text=National%20Geographic&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fnational-geographic-ar.png&text=National%20Geographic&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_national-geographic"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_discovery-channel",
+   "type": "tv",
+   "name": "Discovery Channel",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fdiscovery-channel-ar.png&text=Discovery%20Channel&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fdiscovery-channel-ar.png&text=Discovery%20Channel&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_discovery-channel"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_discovery-science-balkans",
+   "type": "tv",
+   "name": "Discovery Science",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fdiscovery-science-ar.png&text=Discovery%20Science&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fdiscovery-science-ar.png&text=Discovery%20Science&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_discovery-science-balkans"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_304_animal-planet",
+   "type": "tv",
+   "name": "Animal Planet",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fanimal-planet-ar.png&text=Animal%20Planet&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fanimal-planet-ar.png&text=Animal%20Planet&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_304_animal-planet"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_history",
+   "type": "tv",
+   "name": "History",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fgermany%2Fhistory-de.png&text=History&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fgermany%2Fhistory-de.png&text=History&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_history"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_321_hbo",
+   "type": "tv",
+   "name": "HBO",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fhbo-ar.png&text=Hbo&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fhbo-ar.png&text=Hbo&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_321_hbo"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_303_amc",
+   "type": "tv",
+   "name": "AMC",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Famc-ar.png&text=Amc&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Famc-ar.png&text=Amc&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_303_amc"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_tnt",
+   "type": "tv",
+   "name": "TNT",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Ftnt-us.png&text=TNT&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Ftnt-us.png&text=TNT&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_tnt"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_310_comedy-central",
+   "type": "tv",
+   "name": "Comedy Central",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fcomedy-central-ar.png&text=Comedy%20Central&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fcomedy-central-ar.png&text=Comedy%20Central&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_310_comedy-central"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_tlc",
+   "type": "tv",
+   "name": "TLC",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Ftlc-ar.png&text=Tlc&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Ftlc-ar.png&text=Tlc&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_tlc"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_food-network-hd-arabia",
+   "type": "tv",
+   "name": "Food Network",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Ffood-network-ar.png&text=Food%20Network&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Ffood-network-ar.png&text=Food%20Network&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_food-network-hd-arabia"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_382_hgtv",
+   "type": "tv",
+   "name": "HGTV",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fhgtv-ar.png&text=Hgtv&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fhgtv-ar.png&text=Hgtv&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_382_hgtv"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_nickelodeon",
+   "type": "tv",
+   "name": "Nickelodeon",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnickelodeon-us.png&text=Nickelodeon&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnickelodeon-us.png&text=Nickelodeon&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_nickelodeon"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_339_cartoon-network",
+   "type": "tv",
+   "name": "Cartoon Network",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fcartoon-network-ar.png&text=Cartoon%20Network&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fcartoon-network-ar.png&text=Cartoon%20Network&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_339_cartoon-network"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_disney-channel",
+   "type": "tv",
+   "name": "Disney Channel",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fdisney-channel-ar.png&text=Disney%20Channel&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fdisney-channel-ar.png&text=Disney%20Channel&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_disney-channel"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_367_mtv",
+   "type": "tv",
+   "name": "MTV",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fmtv-ar.png&text=MTV&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fmtv-ar.png&text=MTV&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_367_mtv"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_334_paramount-network",
+   "type": "tv",
+   "name": "Paramount Network",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fparamount-network-ar.png&text=Paramount%20Network&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fparamount-network-ar.png&text=Paramount%20Network&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_334_paramount-network"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_317_fx",
+   "type": "tv",
+   "name": "FX",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Ffx-ar.png&text=Fx&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Ffx-ar.png&text=Fx&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_317_fx"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_373_syfy",
+   "type": "tv",
+   "name": "Syfy",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fsyfy-ar.png&text=Syfy&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fsyfy-ar.png&text=Syfy&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_373_syfy"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_bbc-earth-arabia",
+   "type": "tv",
+   "name": "BBC Earth",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Fbbc-one-uk.png&text=BBC%20Earth&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Fbbc-one-uk.png&text=BBC%20Earth&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_bbc-earth-arabia"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_745_nat-geo-wild",
+   "type": "tv",
+   "name": "Nat Geo Wild",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fgermany%2Fnat-geo-wild-de.png&text=Nat%20Geo%20Wild&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fgermany%2Fnat-geo-wild-de.png&text=Nat%20Geo%20Wild&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_745_nat-geo-wild"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_603_smithsonian-channel",
+   "type": "tv",
+   "name": "Smithsonian Channel",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fcanada%2Fsmithsonian-channel-ca.png&text=Smithsonian%20Channel&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fcanada%2Fsmithsonian-channel-ca.png&text=Smithsonian%20Channel&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_603_smithsonian-channel"
+   }
+  }
+ ]
+}

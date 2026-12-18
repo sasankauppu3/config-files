@@ -1,0 +1,260 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_ktv_net_ffe94bd08dce1b8a0f65a4a4",
+   "type": "tv",
+   "name": "Star Sports 1",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-sports-1-in.png&text=Star%20Sports%201&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-sports-1-in.png&text=Star%20Sports%201&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_ffe94bd08dce1b8a0f65a4a4"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_434c00b35ab31fa0ff0dae54",
+   "type": "tv",
+   "name": "Sony Sports Ten 1",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-ten-1-in.png&text=Sony%20Sports%20Ten%201&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-ten-1-in.png&text=Sony%20Sports%20Ten%201&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_434c00b35ab31fa0ff0dae54"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_885_sony-ten-1",
+   "type": "tv",
+   "name": "Sony Ten 1",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-ten-1-in.png&text=Sony%20Ten%201&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-ten-1-in.png&text=Sony%20Ten%201&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_885_sony-ten-1"
+   }
+  },
+  {
+   "id": "nuvio_sport_moviebox_tv_4711910971676181232",
+   "type": "tv",
+   "name": "DD Sports",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fdd-sports-in.png&text=DD%20Sports&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fdd-sports-in.png&text=DD%20Sports&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_moviebox_tv_4711910971676181232"
+   }
+  },
+  {
+   "id": "nuvio_sport_ppv_27493_willow",
+   "type": "tv",
+   "name": "Willow",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fwillow-us.png&text=Willow&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fwillow-us.png&text=Willow&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ppv_27493_willow"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_espn",
+   "type": "tv",
+   "name": "ESPN",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fespn-us.png&text=ESPN&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fespn-us.png&text=ESPN&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_espn"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_fox-sports-1",
+   "type": "tv",
+   "name": "Fox Sports 1",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Ffox-sports-1-us.png&text=FOX%20Sports%201&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Ffox-sports-1-us.png&text=FOX%20Sports%201&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_fox-sports-1"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_bein-sports",
+   "type": "tv",
+   "name": "beIN Sports",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Ffrance%2Fbein-sports-fr.png&text=beIN%20Sports&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Ffrance%2Fbein-sports-fr.png&text=beIN%20Sports&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_bein-sports"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_45a4219652e67c7b23fb33dc",
+   "type": "tv",
+   "name": "DAZN",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fcanada%2Fdazn-ca.png&text=DAZN&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fcanada%2Fdazn-ca.png&text=DAZN&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_45a4219652e67c7b23fb33dc"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_388_tnt-sports",
+   "type": "tv",
+   "name": "TNT Sports",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Ftnt-sports-1-uk.png&text=TNT%20Sports&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Ftnt-sports-1-uk.png&text=TNT%20Sports&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_388_tnt-sports"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_sky-sport-uhd-germany-b",
+   "type": "tv",
+   "name": "Sky Sports",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Fsky-sports-hz-uk.png&text=Sky%20Sports&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Fsky-sports-hz-uk.png&text=Sky%20Sports&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_sky-sport-uhd-germany-b"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_e9cb46c26fd802dae7ec1e61",
+   "type": "tv",
+   "name": "Eurosport",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Feurosport-1-uk.png&text=Eurosport&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Feurosport-1-uk.png&text=Eurosport&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_e9cb46c26fd802dae7ec1e61"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_golf-channel",
+   "type": "tv",
+   "name": "Golf Channel",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fgolf-channel-ar.png&text=Golf%20Channel&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fgolf-channel-ar.png&text=Golf%20Channel&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_golf-channel"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_405_nfl-network",
+   "type": "tv",
+   "name": "NFL Network",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnfl-network-us.png&text=NFL%20Network&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnfl-network-us.png&text=NFL%20Network&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_405_nfl-network"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_nba-tv",
+   "type": "tv",
+   "name": "NBA TV",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnba-tv-us.png&text=NBA%20TV&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnba-tv-us.png&text=NBA%20TV&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_nba-tv"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_mlb-network",
+   "type": "tv",
+   "name": "MLB Network",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fmlb-network-us.png&text=MLB%20Network&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fmlb-network-us.png&text=MLB%20Network&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_mlb-network"
+   }
+  }
+ ]
+}

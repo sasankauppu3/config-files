@@ -1,0 +1,100 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_ktv_net_8a5de8f690b99236fd51c10f",
+   "type": "tv",
+   "name": "Aaj Tak",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Faaj-tak-in.png&text=Aaj%20Tak&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Faaj-tak-in.png&text=Aaj%20Tak&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_8a5de8f690b99236fd51c10f"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_abp-news-united-kingdom",
+   "type": "tv",
+   "name": "ABP News",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fabp-news-in.png&text=Abp%20News&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fabp-news-in.png&text=Abp%20News&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_abp-news-united-kingdom"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_59dbfbb2fad34da8b54ff29e",
+   "type": "tv",
+   "name": "NDTV India",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fndtv-india-in.png&text=Ndtv&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fndtv-india-in.png&text=Ndtv&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_59dbfbb2fad34da8b54ff29e"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_01bafce6d69cd816b5e06629",
+   "type": "tv",
+   "name": "Republic Bharat",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Frepublic-bharat-tv-in.png&text=Republic%20Bharat&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Frepublic-bharat-tv-in.png&text=Republic%20Bharat&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_01bafce6d69cd816b5e06629"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_799954e437b4623a73d55d63",
+   "type": "tv",
+   "name": "Zee News",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzee-news-in.png&text=Zee%20News&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzee-news-in.png&text=Zee%20News&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_799954e437b4623a73d55d63"
+   }
+  },
+  {
+   "id": "nuvio_sport_moviebox_tv_3054586308803844096",
+   "type": "tv",
+   "name": "DD News",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fdd-news-in.png&text=DD%20News&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fdd-news-in.png&text=DD%20News&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_moviebox_tv_3054586308803844096"
+   }
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_dlv_ch_345_cnn",
+   "type": "tv",
+   "name": "CNN",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fcnn-us.png&text=CNN&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fcnn-us.png&text=CNN&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_345_cnn"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_bbc-news-arabic-arabia",
+   "type": "tv",
+   "name": "BBC News",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Fbbc-news-uk.png&text=BBC%20News&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Fbbc-news-uk.png&text=BBC%20News&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_bbc-news-arabic-arabia"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_fox-news",
+   "type": "tv",
+   "name": "Fox News",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Ffox-us.png&text=FOX%20News&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Ffox-us.png&text=FOX%20News&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_fox-news"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_4928c2551eb4372a7dcada87",
+   "type": "tv",
+   "name": "MSNBC",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnbc-us.png&text=MSNBC&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnbc-us.png&text=MSNBC&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_4928c2551eb4372a7dcada87"
+   }
+  },
+  {
+   "id": "nuvio_sport_cdn_ch_xx_cnbc",
+   "type": "tv",
+   "name": "CNBC",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnbc-us.png&text=CNBC&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnbc-us.png&text=CNBC&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_cdn_ch_xx_cnbc"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_bloomberg-bulgaria",
+   "type": "tv",
+   "name": "Bloomberg",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fturkey%2Fbloomberg-ht-tr.png&text=Bloomberg&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fturkey%2Fbloomberg-ht-tr.png&text=Bloomberg&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_bloomberg-bulgaria"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_695_sky-news",
+   "type": "tv",
+   "name": "Sky News",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Faustralia%2Fsky-news-au.png&text=Sky%20News&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Faustralia%2Fsky-news-au.png&text=Sky%20News&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_695_sky-news"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_al-jazeera-arabia",
+   "type": "tv",
+   "name": "Al Jazeera",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Faljazeera-uk.png&text=Al%20Jazeera&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-kingdom%2Faljazeera-uk.png&text=Al%20Jazeera&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_al-jazeera-arabia"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_7180e0bff47dc201dc8a33d3",
+   "type": "tv",
+   "name": "Times Now",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Ftimes-now-in.png&text=Times%20Now&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Ftimes-now-in.png&text=Times%20Now&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_7180e0bff47dc201dc8a33d3"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_fa89446e1f8c9d5c90e6d2ae",
+   "type": "tv",
+   "name": "Republic TV",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Frepublic-tv-in.png&text=Republic%20TV&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Frepublic-tv-in.png&text=Republic%20TV&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_fa89446e1f8c9d5c90e6d2ae"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_wion-hd-united-kingdom",
+   "type": "tv",
+   "name": "WION",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fwion-in.png&text=Wion&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fwion-in.png&text=Wion&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_wion-hd-united-kingdom"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_297_fox-business",
+   "type": "tv",
+   "name": "Fox Business",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Ffox-us.png&text=FOX%20Business&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Ffox-us.png&text=FOX%20Business&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_297_fox-business"
+   }
+  },
+  {
+   "id": "nuvio_sport_dlv_ch_613_newsmax",
+   "type": "tv",
+   "name": "Newsmax",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnewsmax2-us.png&text=Newsmax&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fnewsmax2-us.png&text=Newsmax&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_dlv_ch_613_newsmax"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_euronews-albania",
+   "type": "tv",
+   "name": "Euronews",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fcanada%2Feuro-news-ca.png&text=Euronews&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fcanada%2Feuro-news-ca.png&text=Euronews&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_euronews-albania"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_dw-arabic-arabia",
+   "type": "tv",
+   "name": "DW",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fgermany%2Fdw-de.png&text=Dw&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fgermany%2Fdw-de.png&text=Dw&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_dw-arabic-arabia"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_nhk-world-hd-united-kingdom",
+   "type": "tv",
+   "name": "NHK World",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Finternational%2Fnhk-world-hd-int.png&text=Nhk%20World&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Finternational%2Fnhk-world-hd-int.png&text=Nhk%20World&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_nhk-world-hd-united-kingdom"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_cna-albania",
+   "type": "tv",
+   "name": "CNA",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Finternational%2Fcna-int.png&text=Cna&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Finternational%2Fcna-int.png&text=Cna&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_cna-albania"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_abc-news-albania",
+   "type": "tv",
+   "name": "ABC News",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fabc-news-us.png&text=ABC%20News&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fabc-news-us.png&text=ABC%20News&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_abc-news-albania"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_38234c2baffd678b1150cabd",
+   "type": "tv",
+   "name": "CBS News",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fcbs-logo-white-us.png&text=CBS%20News&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Funited-states%2Fcbs-logo-white-us.png&text=CBS%20News&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_38234c2baffd678b1150cabd"
+   }
+  }
+ ]
+}

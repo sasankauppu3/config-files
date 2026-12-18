@@ -1,0 +1,100 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_ktv_net_71f256d207b3acb56d961dce",
+   "type": "tv",
+   "name": "Star Maa Movies",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-maa-movies-hd-in.png&text=Star%20Maa%20Movies&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-maa-movies-hd-in.png&text=Star%20Maa%20Movies&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_71f256d207b3acb56d961dce"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_7cb843dc9d5f0d6812ccc24a",
+   "type": "tv",
+   "name": "Gemini Movies",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Gemini+Movies&lg=movies&ch=Gemini+Movies&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Gemini+Movies&lg=movies&ch=Gemini+Movies&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_7cb843dc9d5f0d6812ccc24a"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_e40b351b87d0ad52fea78268",
+   "type": "tv",
+   "name": "Zee Cinemalu",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzee-cinemalu-in.png&text=Zee%20Cinemalu&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzee-cinemalu-in.png&text=Zee%20Cinemalu&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_e40b351b87d0ad52fea78268"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_4c023cd2c1b559d5ededd235",
+   "type": "tv",
+   "name": "Gemini Comedy",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Gemini+Comedy&lg=entertainment&ch=Gemini+Comedy&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Gemini+Comedy&lg=entertainment&ch=Gemini+Comedy&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_4c023cd2c1b559d5ededd235"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_1e44b7b994825ac9fd6c5796",
+   "type": "tv",
+   "name": "Gemini Music",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Gemini+Music&lg=music&ch=Gemini+Music&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Gemini+Music&lg=music&ch=Gemini+Music&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_1e44b7b994825ac9fd6c5796"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_bb7e3c0b992c78968b0e3b95",
+   "type": "tv",
+   "name": "Etv Cinema Telugu",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Cinema+Telugu&lg=movies&ch=Etv+Cinema+Telugu&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Cinema+Telugu&lg=movies&ch=Etv+Cinema+Telugu&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_bb7e3c0b992c78968b0e3b95"
+   }
+  }
+ ]
+}

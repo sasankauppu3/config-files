@@ -1,0 +1,292 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_vavoo_ch_star-plus-albania",
+   "type": "tv",
+   "name": "Star Plus",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-plus-in.png&text=Star%20Plus&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-plus-in.png&text=Star%20Plus&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_star-plus-albania"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_5d575cef82637d095af5f36a",
+   "type": "tv",
+   "name": "Colors",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fcolors-in.png&text=Colors&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fcolors-in.png&text=Colors&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_5d575cef82637d095af5f36a"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_bdb3d52d72cffee4997bf649",
+   "type": "tv",
+   "name": "Zee TV",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzee-tv-in.png&text=Zee%20TV&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzee-tv-in.png&text=Zee%20TV&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_bdb3d52d72cffee4997bf649"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_66e4e36a3825ec97a62faeb7",
+   "type": "tv",
+   "name": "Sony Entertainment",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-entertainment-television-in.png&text=Sony%20Entertainment&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-entertainment-television-in.png&text=Sony%20Entertainment&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_66e4e36a3825ec97a62faeb7"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_sony-sab-united-kingdom",
+   "type": "tv",
+   "name": "Sony SAB",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-sab-in.png&text=Sony%20Sab&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-sab-in.png&text=Sony%20Sab&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_sony-sab-united-kingdom"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_a721304cbab4c9912de50cd6",
+   "type": "tv",
+   "name": "Star Bharat",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-bharat-in.png&text=Star%20Bharat&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-bharat-in.png&text=Star%20Bharat&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_a721304cbab4c9912de50cd6"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_6745f0afca72720bdbaa12d4",
+   "type": "tv",
+   "name": "Star Utsav",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-utsav-in.png&text=Star%20Utsav&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-utsav-in.png&text=Star%20Utsav&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_6745f0afca72720bdbaa12d4"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_bbea377788dc00d4fa9d573d",
+   "type": "tv",
+   "name": "Sony Pal",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-pal-in.png&text=Sony%20Pal&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-pal-in.png&text=Sony%20Pal&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_bbea377788dc00d4fa9d573d"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_e196213c19fed34a34cc3b22",
+   "type": "tv",
+   "name": "Colors Rishtey",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fcolors-rishtey-in.png&text=Colors%20Rishtey&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fcolors-rishtey-in.png&text=Colors%20Rishtey&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_e196213c19fed34a34cc3b22"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_019ee658f5b0c9233446227d",
+   "type": "tv",
+   "name": "Dangal TV",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fdangal-in.png&text=Dangal%20TV&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fdangal-in.png&text=Dangal%20TV&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_019ee658f5b0c9233446227d"
+   }
+  },
+  {
+   "id": "nuvio_sport_moviebox_tv_5936890070320956144",
+   "type": "tv",
+   "name": "DD National",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fdd-national-in.png&text=DD%20National&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fdd-national-in.png&text=DD%20National&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_moviebox_tv_5936890070320956144"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_007a498be1c6701ccb3f5568",
+   "type": "tv",
+   "name": "Bigg Boss",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Bigg+Boss&lg=other&ch=Bigg+Boss&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Bigg+Boss&lg=other&ch=Bigg+Boss&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_007a498be1c6701ccb3f5568"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_edad6c5bc73dc45ab68a98f0",
+   "type": "tv",
+   "name": "MTV India",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fmtv-ar.png&text=MTV&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fargentina%2Fmtv-ar.png&text=MTV&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_edad6c5bc73dc45ab68a98f0"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_3f0f7c32e52b874b1336cc87",
+   "type": "tv",
+   "name": "Zoom",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzoom-in.png&text=Zoom&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzoom-in.png&text=Zoom&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_3f0f7c32e52b874b1336cc87"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_38e124a9dd0f59370b597b9d",
+   "type": "tv",
+   "name": "Colors Infinity",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fcolors-infinity-in.png&text=Colors%20Infinity&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fcolors-infinity-in.png&text=Colors%20Infinity&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_38e124a9dd0f59370b597b9d"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_9741624954f0d23d1ddf4f65",
+   "type": "tv",
+   "name": "Sony Yay",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-yay-in.png&text=Sony%20Yay&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fsony-yay-in.png&text=Sony%20Yay&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_9741624954f0d23d1ddf4f65"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_c93c75b81ef49e4ee04bda8a",
+   "type": "tv",
+   "name": "Pogo",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fpogo-in.png&text=Pogo&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fpogo-in.png&text=Pogo&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_c93c75b81ef49e4ee04bda8a"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_627052a3518b52391aa38ada",
+   "type": "tv",
+   "name": "Hungama",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fhungama-in.png&text=Hungama&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fhungama-in.png&text=Hungama&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_627052a3518b52391aa38ada"
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "com.sasanka.telugu-live-tv",
+ "version": "1.4.0",
+ "name": "Live TV Channels",
+ "description": "Curated Telugu, Hindi and English live channels for Nuvio, organized by category. Playback via Nuvio Live Sports addon.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "tv"
+ ],
+ "catalogs": [
+  {
+   "type": "tv",
+   "id": "telugu-entertainment",
+   "name": "Telugu Channels",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "telugu-movies",
+   "name": "Telugu Movie Channels",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "telugu-news",
+   "name": "Telugu News",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "telugu-devotional",
+   "name": "Telugu Devotional",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "hindi-entertainment",
+   "name": "Hindi Channels",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "hindi-movies",
+   "name": "Hindi Movie Channels",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "hindi-news",
+   "name": "Hindi News",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "english-news",
+   "name": "English News",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "english-entertainment",
+   "name": "English Channels",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "sports-channels",
+   "name": "Sports Channels",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  }
+ ],
+ "behaviorHints": {
+  "configurable": false
+ }
+}

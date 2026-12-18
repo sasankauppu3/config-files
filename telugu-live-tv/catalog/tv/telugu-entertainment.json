@@ -1,0 +1,212 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_ktv_net_28dec300aff2e9bec3f96021",
+   "type": "tv",
+   "name": "Star Maa",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-maa-in.png&text=Star%20Maa&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-maa-in.png&text=Star%20Maa&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_28dec300aff2e9bec3f96021"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_4919cec1fc02370672d7c94a",
+   "type": "tv",
+   "name": "Star Maa Gold",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-maa-gold-in.png&text=Star%20Maa%20Gold&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fstar-maa-gold-in.png&text=Star%20Maa%20Gold&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_4919cec1fc02370672d7c94a"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_a7ec9b2f88a97dc8784a46da",
+   "type": "tv",
+   "name": "Zee Telugu",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzee-telugu-in.png&text=Zee%20Telugu&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Findia%2Fzee-telugu-in.png&text=Zee%20Telugu&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_a7ec9b2f88a97dc8784a46da"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_566995345022f5dc6ef871e4",
+   "type": "tv",
+   "name": "Gemini",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Gemini&lg=other&ch=Gemini&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Gemini&lg=other&ch=Gemini&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_566995345022f5dc6ef871e4"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_4e912216b3e1a1f9bd6b79bf",
+   "type": "tv",
+   "name": "Etv Andhra Pradesh",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Andhra+Pradesh&lg=other&ch=Etv+Andhra+Pradesh&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Andhra+Pradesh&lg=other&ch=Etv+Andhra+Pradesh&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_4e912216b3e1a1f9bd6b79bf"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_a5c2f663813b90e55b0961f5",
+   "type": "tv",
+   "name": "Etv Telangana",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Telangana&lg=other&ch=Etv+Telangana&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Telangana&lg=other&ch=Etv+Telangana&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_a5c2f663813b90e55b0961f5"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_8d9ca301ac0443b450deef96",
+   "type": "tv",
+   "name": "Etv Plus",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Plus&lg=other&ch=Etv+Plus&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Plus&lg=other&ch=Etv+Plus&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_8d9ca301ac0443b450deef96"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_60889a5071c145602e176683",
+   "type": "tv",
+   "name": "Etv Life",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Life&lg=other&ch=Etv+Life&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Etv+Life&lg=other&ch=Etv+Life&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_60889a5071c145602e176683"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_19cf3290c4397b291698ef62",
+   "type": "tv",
+   "name": "Mana TV",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Mana+TV&lg=other&ch=Mana+TV&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Mana+TV&lg=other&ch=Mana+TV&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_19cf3290c4397b291698ef62"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_b8d801cfdb93cb701d14ee90",
+   "type": "tv",
+   "name": "Mana TV International",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Mana+TV+International&lg=other&ch=Mana+TV+International&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Mana+TV+International&lg=other&ch=Mana+TV+International&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_b8d801cfdb93cb701d14ee90"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_aa2b95dc6e1a40b377b59bd9",
+   "type": "tv",
+   "name": "Vanitha TV",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Vanitha+TV&lg=other&ch=Vanitha+TV&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Vanitha+TV&lg=other&ch=Vanitha+TV&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_aa2b95dc6e1a40b377b59bd9"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_55e4a8592b5b661d05b7d969",
+   "type": "tv",
+   "name": "Studio One Plus",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Studio+One+Plus&lg=other&ch=Studio+One+Plus&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Studio+One+Plus&lg=other&ch=Studio+One+Plus&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_55e4a8592b5b661d05b7d969"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_e20f6f12541d010a967f6a4c",
+   "type": "tv",
+   "name": "Nat Geo Telugu",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Nat+Geo+Telugu&lg=documentary&ch=Nat+Geo+Telugu&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Nat+Geo+Telugu&lg=documentary&ch=Nat+Geo+Telugu&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_e20f6f12541d010a967f6a4c"
+   }
+  }
+ ]
+}

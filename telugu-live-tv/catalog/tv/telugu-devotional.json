@@ -1,0 +1,52 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_moviebox_tv_6389202765708936864",
+   "type": "tv",
+   "name": "Aastha Telugu",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Aastha+Telugu&lg=India&ch=Aastha+Telugu&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Aastha+Telugu&lg=India&ch=Aastha+Telugu&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_moviebox_tv_6389202765708936864"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_303ffc1ea353ce5c4003009f",
+   "type": "tv",
+   "name": "Bhakti TV",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Bhakti+TV&lg=other&ch=Bhakti+TV&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Bhakti+TV&lg=other&ch=Bhakti+TV&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_303ffc1ea353ce5c4003009f"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_caf07a87309eb2d8ae3180b7",
+   "type": "tv",
+   "name": "Mahaa Bhakti",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Mahaa+Bhakti&lg=other&ch=Mahaa+Bhakti&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Mahaa+Bhakti&lg=other&ch=Mahaa+Bhakti&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_caf07a87309eb2d8ae3180b7"
+   }
+  }
+ ]
+}

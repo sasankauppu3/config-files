@@ -1,0 +1,132 @@
+{
+ "metas": [
+  {
+   "id": "nuvio_sport_ktv_net_c69878e269bda3b3a36cde1c",
+   "type": "tv",
+   "name": "TV 9 Telugu News",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=TV+9+Telugu+News&lg=news&ch=TV+9+Telugu+News&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=TV+9+Telugu+News&lg=news&ch=TV+9+Telugu+News&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_c69878e269bda3b3a36cde1c"
+   }
+  },
+  {
+   "id": "nuvio_sport_vavoo_ch_ntv-albania",
+   "type": "tv",
+   "name": "NTV",
+   "poster": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fgermany%2Fntv-de.png&text=Ntv&color=64748b&embed=1&c24=1&v=2",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Ftv-logo%2Ftv-logos%40main%2Fcountries%2Fgermany%2Fntv-de.png&text=Ntv&color=64748b&embed=1&c24=1&v=2",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_vavoo_ch_ntv-albania"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_bcec3f24be56dffdd03954b1",
+   "type": "tv",
+   "name": "Sakshi TV",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Sakshi+TV&lg=other&ch=Sakshi+TV&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Sakshi+TV&lg=other&ch=Sakshi+TV&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_bcec3f24be56dffdd03954b1"
+   }
+  },
+  {
+   "id": "nuvio_sport_moviebox_tv_804739227769626176",
+   "type": "tv",
+   "name": "10TV",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=10+TV&lg=India&ch=10+TV&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=10+TV&lg=India&ch=10+TV&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_moviebox_tv_804739227769626176"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_df6474000d4ac131ca4e9747",
+   "type": "tv",
+   "name": "V6 News",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=V6+News&lg=news&ch=V6+News&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=V6+News&lg=news&ch=V6+News&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_df6474000d4ac131ca4e9747"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_d91d530d2e7d1045a9abae4e",
+   "type": "tv",
+   "name": "Zee News Telugu",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Zee+News+Telugu&lg=news&ch=Zee+News+Telugu&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Zee+News+Telugu&lg=news&ch=Zee+News+Telugu&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_d91d530d2e7d1045a9abae4e"
+   }
+  },
+  {
+   "id": "nuvio_sport_moviebox_tv_7184450938777000608",
+   "type": "tv",
+   "name": "ABN TV India",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=ABN+TV+India&lg=United+States&ch=ABN+TV+India&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=ABN+TV+India&lg=United+States&ch=ABN+TV+India&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 Telugu live channel",
+   "genres": [
+    "Telugu Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_moviebox_tv_7184450938777000608"
+   }
+  },
+  {
+   "id": "nuvio_sport_ktv_net_a6615e14656a566252eeb5a0",
+   "type": "tv",
+   "name": "Raj News",
+   "poster": "https://nuviosports.xyz/img/match?cat=networks&title=Raj+News&lg=news&ch=Raj+News&st=live&shape=landscape&c24=1&v=4",
+   "posterShape": "landscape",
+   "background": "https://nuviosports.xyz/img/match?cat=networks&title=Raj+News&lg=news&ch=Raj+News&st=live&shape=landscape&c24=1&v=4",
+   "description": "24/7 live channel",
+   "genres": [
+    "Live TV"
+   ],
+   "releaseInfo": "24/7",
+   "behaviorHints": {
+    "defaultVideoId": "nuvio_sport_ktv_net_a6615e14656a566252eeb5a0"
+   }
+  }
+ ]
+}
