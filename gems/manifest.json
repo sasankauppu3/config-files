@@ -1,8 +1,8 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.1.2",
+ "version": "1.2.0",
  "name": "Deepu Gems",
- "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every 10 days.",
+ "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every Friday.",
  "resources": [
   "catalog"
  ],
@@ -52,6 +52,11 @@
    "type": "movie",
    "id": "telugu-dubbed-gems",
    "name": "🎙️ Telugu Dubbed Gems"
+  },
+  {
+   "type": "movie",
+   "id": "telugu-dubbed-new",
+   "name": "🎙️🆕 Telugu Dubbed New"
   },
   {
    "type": "movie",
