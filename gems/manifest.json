@@ -1,6 +1,6 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.4.3",
+ "version": "1.4.4",
  "name": "Deepu Gems",
  "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every Friday.",
  "resources": [
@@ -14,12 +14,6 @@
   "tt"
  ],
  "catalogs": [
-  {
-   "type": "movie",
-   "id": "hero-newest",
-   "name": "🆕 Hero Newest",
-   "showInHome": false
-  },
   {
    "type": "movie",
    "id": "telugu-hidden-gems",
@@ -95,6 +89,12 @@
    "type": "movie",
    "id": "prime-picks",
    "name": "▶️ Prime Picks",
+   "showInHome": false
+  },
+  {
+   "type": "movie",
+   "id": "hero-newest",
+   "name": "🆕 Hero Newest",
    "showInHome": false
   }
  ],
