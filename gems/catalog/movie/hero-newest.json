@@ -19,13 +19,13 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt22084616",
+   "id": "tt16311594",
    "type": "movie",
-   "name": "Spider-Man: Brand New Day",
-   "poster": "https://images.metahub.space/poster/small/tt22084616/img",
-   "background": "https://images.metahub.space/background/medium/tt22084616/img",
-   "description": "A forgotten Peter Parker lives alone as a full-time Spider-Man until mounting pressure triggers a dangerous change and a powerful new enemy emerges.",
-   "releaseInfo": "2026"
+   "name": "F1: The Movie",
+   "poster": "https://images.metahub.space/poster/small/tt16311594/img",
+   "background": "https://images.metahub.space/background/medium/tt16311594/img",
+   "description": "A Formula One driver comes out of retirement to mentor and team up with a younger driver.",
+   "releaseInfo": "2025"
   },
   {
    "id": "tt37501891",
@@ -46,13 +46,13 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt33764258",
+   "id": "tt5950044",
    "type": "movie",
-   "name": "The Odyssey",
-   "poster": "https://images.metahub.space/poster/small/tt33764258/img",
-   "background": "https://images.metahub.space/background/medium/tt33764258/img",
-   "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
-   "releaseInfo": "2026"
+   "name": "Superman",
+   "poster": "https://images.metahub.space/poster/small/tt5950044/img",
+   "background": "https://images.metahub.space/background/medium/tt5950044/img",
+   "description": "Superman must reconcile his alien Kryptonian heritage with his human upbringing as reporter Clark Kent. As the embodiment of truth, justice and the American way he soon finds himself in a world that views these as old-fashioned.",
+   "releaseInfo": "2025"
   },
   {
    "id": "tt35279341",
@@ -73,13 +73,13 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt34890576",
+   "id": "tt26581740",
    "type": "movie",
-   "name": "Clayface",
-   "poster": "https://images.metahub.space/poster/small/tt34890576/img",
-   "background": "https://images.metahub.space/background/medium/tt34890576/img",
-   "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
-   "releaseInfo": "2026"
+   "name": "Weapons",
+   "poster": "https://images.metahub.space/poster/small/tt26581740/img",
+   "background": "https://images.metahub.space/background/medium/tt26581740/img",
+   "description": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
+   "releaseInfo": "2025"
   },
   {
    "id": "tt43089752",
@@ -100,13 +100,13 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt35538033",
+   "id": "tt31193180",
    "type": "movie",
-   "name": "Resident Evil",
-   "poster": "https://images.metahub.space/poster/small/tt35538033/img",
-   "background": "https://images.metahub.space/background/medium/tt35538033/img",
-   "description": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive.",
-   "releaseInfo": "2026"
+   "name": "Sinners",
+   "poster": "https://images.metahub.space/poster/small/tt31193180/img",
+   "background": "https://images.metahub.space/background/medium/tt31193180/img",
+   "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
+   "releaseInfo": "2025"
   }
  ]
 }
