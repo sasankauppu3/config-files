@@ -1,6 +1,6 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.3.9",
+ "version": "1.4.0",
  "name": "Deepu Gems",
  "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every Friday.",
  "resources": [
@@ -17,82 +17,84 @@
   {
    "type": "movie",
    "id": "hero-newest",
-   "name": "\ud83c\udd95 Hero Newest"
-  },
-  {
-   "type": "movie",
-   "id": "weekend-picks",
-   "name": "\ud83c\udf7f Weekend Picks"
+   "name": "🆕 Hero Newest"
   },
   {
    "type": "movie",
    "id": "hindi-new-ott",
-   "name": "\ud83c\udd95 Hindi New on OTT"
+   "name": "🆕 Hindi New on OTT"
   },
   {
    "type": "movie",
    "id": "hindi-hidden-gems",
-   "name": "\ud83d\udc8e Hindi Hidden Gems"
+   "name": "💎 Hindi Hidden Gems"
   },
   {
    "type": "movie",
    "id": "hindi-comfort-gems",
-   "name": "\ud83d\udecb\ufe0f Hindi Comfort Gems"
+   "name": "🛋️ Hindi Comfort Gems"
   },
   {
    "type": "movie",
    "id": "telugu-hidden-gems",
-   "name": "\ud83d\udc8e Telugu Hidden Gems"
+   "name": "💎 Telugu Hidden Gems"
   },
   {
    "type": "movie",
    "id": "telugu-comfort-gems",
-   "name": "\ud83d\udecb\ufe0f Telugu Comfort Gems"
+   "name": "🛋️ Telugu Comfort Gems"
   },
   {
    "type": "movie",
    "id": "english-hidden-gems",
-   "name": "\ud83d\udc8e English Hidden Gems"
+   "name": "💎 English Hidden Gems"
   },
   {
    "type": "movie",
    "id": "english-comfort-gems",
-   "name": "\ud83d\udecb\ufe0f English Comfort Gems"
+   "name": "🛋️ English Comfort Gems"
   },
   {
    "type": "movie",
    "id": "telugu-dubbed-gems",
-   "name": "\ud83c\udf99\ufe0f Telugu Dubbed Gems"
+   "name": "🎙️ Telugu Dubbed Gems"
   },
   {
    "type": "movie",
    "id": "telugu-dubbed-new",
-   "name": "\ud83c\udf99\ufe0f\ud83c\udd95 Telugu Dubbed New"
+   "name": "🎙️🆕 Telugu Dubbed New"
   },
   {
    "type": "movie",
    "id": "international-cinema-english-dubbed",
-   "name": "\ud83c\udf0d\ud83c\udf99\ufe0f International Cinema (English Dubbed)"
+   "name": "🌍🎙️ International Cinema (English Dubbed)"
   },
   {
    "type": "series",
    "id": "telugu-web-shows",
-   "name": "\ud83d\udcfa Telugu Web Shows"
+   "name": "📺 Telugu Web Shows"
+  },
+  {
+   "type": "series",
+   "id": "hindi-web-shows",
+   "name": "📺 Hindi Web Shows"
   },
   {
    "type": "series",
    "id": "telugu-reality",
-   "name": "\ud83c\udfa4 Telugu Reality"
+   "name": "🎤 Telugu Reality"
   },
   {
    "type": "movie",
    "id": "etv-win",
-   "name": "\ud83d\udcfa ETV Win Picks"
+   "name": "📺 ETV Win Picks",
+   "showInHome": false
   },
   {
    "type": "movie",
    "id": "prime-picks",
-   "name": "\u25b6\ufe0f Prime Picks"
+   "name": "▶️ Prime Picks",
+   "showInHome": false
   }
  ],
  "behaviorHints": {
