@@ -1,6 +1,6 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.4.2",
+ "version": "1.4.3",
  "name": "Deepu Gems",
  "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every Friday.",
  "resources": [
@@ -22,6 +22,16 @@
   },
   {
    "type": "movie",
+   "id": "telugu-hidden-gems",
+   "name": "💎 Telugu Hidden Gems"
+  },
+  {
+   "type": "movie",
+   "id": "telugu-comfort-gems",
+   "name": "🛋️ Telugu Comfort Gems"
+  },
+  {
+   "type": "movie",
    "id": "hindi-new-ott",
    "name": "🆕 Hindi New on OTT"
   },
@@ -34,16 +44,6 @@
    "type": "movie",
    "id": "hindi-comfort-gems",
    "name": "🛋️ Hindi Comfort Gems"
-  },
-  {
-   "type": "movie",
-   "id": "telugu-hidden-gems",
-   "name": "💎 Telugu Hidden Gems"
-  },
-  {
-   "type": "movie",
-   "id": "telugu-comfort-gems",
-   "name": "🛋️ Telugu Comfort Gems"
   },
   {
    "type": "movie",
