@@ -19,13 +19,13 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt16311594",
+   "id": "tt28650488",
    "type": "movie",
-   "name": "F1: The Movie",
-   "poster": "https://images.metahub.space/poster/small/tt16311594/img",
-   "background": "https://images.metahub.space/background/medium/tt16311594/img",
-   "description": "A Formula One driver comes out of retirement to mentor and team up with a younger driver.",
-   "releaseInfo": "2025"
+   "name": "The Super Mario Galaxy Movie",
+   "poster": "https://images.metahub.space/poster/small/tt28650488/img",
+   "background": "https://images.metahub.space/background/medium/tt28650488/img",
+   "description": "Mario ventures into space, exploring cosmic worlds and tackling galactic challenges far from the familiar Mushroom Kingdom.",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt37501891",
@@ -46,13 +46,13 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt5950044",
+   "id": "tt18270542",
    "type": "movie",
-   "name": "Superman",
-   "poster": "https://images.metahub.space/poster/small/tt5950044/img",
-   "background": "https://images.metahub.space/background/medium/tt5950044/img",
-   "description": "Superman must reconcile his alien Kryptonian heritage with his human upbringing as reporter Clark Kent. As the embodiment of truth, justice and the American way he soon finds himself in a world that views these as old-fashioned.",
-   "releaseInfo": "2025"
+   "name": "Ray Gunn",
+   "poster": "https://images.metahub.space/poster/small/tt18270542/img",
+   "background": "https://images.metahub.space/background/medium/tt18270542/img",
+   "description": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt35279341",
@@ -73,13 +73,13 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt26581740",
+   "id": "tt37593192",
    "type": "movie",
-   "name": "Weapons",
-   "poster": "https://images.metahub.space/poster/small/tt26581740/img",
-   "background": "https://images.metahub.space/background/medium/tt26581740/img",
-   "description": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance.",
-   "releaseInfo": "2025"
+   "name": "Bad Day",
+   "poster": "https://images.metahub.space/poster/small/tt37593192/img",
+   "background": "https://images.metahub.space/background/medium/tt37593192/img",
+   "description": "A single mother struggles to fulfill a small promise to her daughter during the most devastating day she's ever faced.",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt43089752",
@@ -100,13 +100,13 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt31193180",
+   "id": "tt32357218",
    "type": "movie",
-   "name": "Sinners",
-   "poster": "https://images.metahub.space/poster/small/tt31193180/img",
-   "background": "https://images.metahub.space/background/medium/tt31193180/img",
-   "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
-   "releaseInfo": "2025"
+   "name": "Shelter",
+   "poster": "https://images.metahub.space/poster/small/tt32357218/img",
+   "background": "https://images.metahub.space/background/medium/tt32357218/img",
+   "description": "A reclusive former government assassin finds his forced isolation shattered when a stranded supply girl triggers a lethal tracking system, forcing him to defend her against his old handler's relentless execution squads.",
+   "releaseInfo": "2026"
   }
  ]
 }
