@@ -1,13 +1,14 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.3.7",
+ "version": "1.3.8",
  "name": "Deepu Gems",
  "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every Friday.",
  "resources": [
   "catalog"
  ],
  "types": [
-  "movie"
+  "movie",
+  "series"
  ],
  "idPrefixes": [
   "tt"
@@ -72,6 +73,16 @@
    "type": "movie",
    "id": "international-cinema-english-dubbed",
    "name": "🌍🎙️ International Cinema (English Dubbed)"
+  },
+  {
+   "type": "series",
+   "id": "telugu-web-shows",
+   "name": "📺 Telugu Web Shows"
+  },
+  {
+   "type": "series",
+   "id": "telugu-reality",
+   "name": "🎤 Telugu Reality"
   }
  ],
  "behaviorHints": {
