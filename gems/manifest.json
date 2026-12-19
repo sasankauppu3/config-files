@@ -1,6 +1,6 @@
 {
  "id": "com.sasanka.gems",
- "version": "1.3.2",
+ "version": "1.3.3",
  "name": "Deepu Gems",
  "description": "Curated hidden, comfort, dubbed and international gems. Refreshed every Friday.",
  "resources": [
@@ -16,72 +16,72 @@
   {
    "type": "movie",
    "id": "weekend-picks",
-   "name": "🍿 Weekend Picks"
+   "name": "\ud83c\udf7f Weekend Picks"
   },
   {
    "type": "movie",
    "id": "hindi-new-ott",
-   "name": "🆕 Hindi New on OTT"
+   "name": "\ud83c\udd95 Hindi New on OTT"
   },
   {
    "type": "movie",
    "id": "hindi-hidden-gems",
-   "name": "💎 Hindi Hidden Gems"
+   "name": "\ud83d\udc8e Hindi Hidden Gems"
   },
   {
    "type": "movie",
    "id": "hindi-comfort-gems",
-   "name": "🛋️ Hindi Comfort Gems"
+   "name": "\ud83d\udecb\ufe0f Hindi Comfort Gems"
   },
   {
    "type": "movie",
    "id": "telugu-hidden-gems",
-   "name": "💎 Telugu Hidden Gems"
+   "name": "\ud83d\udc8e Telugu Hidden Gems"
   },
   {
    "type": "movie",
    "id": "telugu-comfort-gems",
-   "name": "🛋️ Telugu Comfort Gems"
+   "name": "\ud83d\udecb\ufe0f Telugu Comfort Gems"
   },
   {
    "type": "movie",
    "id": "english-hidden-gems",
-   "name": "💎 English Hidden Gems"
+   "name": "\ud83d\udc8e English Hidden Gems"
   },
   {
    "type": "movie",
    "id": "english-comfort-gems",
-   "name": "🛋️ English Comfort Gems"
+   "name": "\ud83d\udecb\ufe0f English Comfort Gems"
   },
   {
    "type": "movie",
    "id": "telugu-dubbed-gems",
-   "name": "🎙️ Telugu Dubbed Gems"
+   "name": "\ud83c\udf99\ufe0f Telugu Dubbed Gems"
   },
   {
    "type": "movie",
    "id": "telugu-dubbed-new",
-   "name": "🎙️🆕 Telugu Dubbed New"
+   "name": "\ud83c\udf99\ufe0f\ud83c\udd95 Telugu Dubbed New"
   },
   {
    "type": "movie",
    "id": "international-cinema-english-dubbed",
-   "name": "🌍🎙️ International Cinema (English Dubbed)"
+   "name": "\ud83c\udf0d\ud83c\udf99\ufe0f International Cinema (English Dubbed)"
   },
   {
    "type": "movie",
    "id": "telugu-essentials",
-   "name": "🏆 Telugu All-Time Essentials"
+   "name": "\ud83c\udfc6 Telugu All-Time Essentials"
   },
   {
    "type": "movie",
    "id": "hindi-essentials",
-   "name": "🏆 Hindi All-Time Essentials"
+   "name": "\ud83c\udfc6 Hindi All-Time Essentials"
   },
   {
    "type": "movie",
    "id": "english-essentials",
-   "name": "🏆 English All-Time Essentials"
+   "name": "\ud83c\udfc6 English All-Time Essentials"
   }
  ],
  "behaviorHints": {
