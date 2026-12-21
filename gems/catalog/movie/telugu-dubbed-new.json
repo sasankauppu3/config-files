@@ -1,1 +1,130 @@
-{"metas": [{"id": "tt34515768", "type": "movie", "name": "O.M: Operation Mole", "poster": "https://images.metahub.space/poster/small/tt34515768/img", "background": "https://images.metahub.space/background/medium/tt34515768/img", "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.", "releaseInfo": "2026"}, {"id": "tt41296534", "type": "movie", "name": "Melcow Pondicherry", "poster": "https://images.metahub.space/poster/small/tt41296534/img", "background": "https://images.metahub.space/background/medium/tt41296534/img", "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds.", "releaseInfo": "2026"}, {"id": "tt41687980", "type": "movie", "name": "Appa Kutty", "poster": "https://images.metahub.space/poster/small/tt41687980/img", "background": "https://images.metahub.space/background/medium/tt41687980/img", "description": "A father battles through perilous circumstances to protect his daughter, with their deep emotional connection driving the action.", "releaseInfo": "2026"}, {"id": "tt38123579", "type": "movie", "name": "Sathyavan Savithiri", "poster": "https://images.metahub.space/poster/small/tt38123579/img", "background": "https://images.metahub.space/background/medium/tt38123579/img", "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice.", "releaseInfo": "2026"}, {"id": "tt27988879", "type": "movie", "name": "Ramayana", "poster": "https://images.metahub.space/poster/small/tt27988879/img", "background": "https://images.metahub.space/background/medium/tt27988879/img", "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.", "releaseInfo": "2026"}, {"id": "tt38354266", "type": "movie", "name": "Chor Nikal Ke Bhaga 2", "poster": "https://images.metahub.space/poster/small/tt38354266/img", "background": "https://images.metahub.space/background/medium/tt38354266/img", "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.", "releaseInfo": "2026"}, {"id": "tt49855692", "type": "movie", "name": "John Doe", "poster": "https://images.metahub.space/poster/small/tt49855692/img", "background": "https://images.metahub.space/background/medium/tt49855692/img", "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.", "releaseInfo": "2026"}, {"id": "tt39460608", "type": "movie", "name": "Aaram", "poster": "https://images.metahub.space/poster/small/tt39460608/img", "background": "https://images.metahub.space/background/medium/tt39460608/img", "description": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide.", "releaseInfo": "2026"}, {"id": "tt40855841", "type": "movie", "name": "Nayi Naveli", "poster": "https://images.metahub.space/poster/small/tt40855841/img", "background": "https://images.metahub.space/background/medium/tt40855841/img", "description": "A picture-perfect bride transforms a chaotic Meerut household into paradise. But when her brother-in-law grows suspicious, he begins to wonder: is the ideal daughter-in-law actually an evil force from another world?", "releaseInfo": "2026"}, {"id": "tt43625955", "type": "movie", "name": "L&O - Law and Order", "poster": "https://images.metahub.space/poster/small/tt43625955/img", "background": "https://images.metahub.space/background/medium/tt43625955/img", "description": "After losing his son to a drug empire, DYSP Balagopal joins four fearless recruits to take down the ruthless Pacha and his cartel. The return of legendary gangster Karikkamuri Shanmughan sets the stage for an explosive final showdown", "releaseInfo": "2026"}, {"id": "tt44878818", "type": "movie", "name": "Bouma 2026", "poster": "https://images.metahub.space/poster/small/tt44878818/img", "background": "https://images.metahub.space/background/medium/tt44878818/img", "description": "Bound to an estate shrouded in tragic secrets, a struggling singer journeys to a place she barely remembers, only to find the line between her past and present blurring.", "releaseInfo": "2026"}, {"id": "tt38192494", "type": "movie", "name": "Scene", "poster": "https://images.metahub.space/poster/small/tt38192494/img", "background": "https://images.metahub.space/background/medium/tt38192494/img", "description": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.", "releaseInfo": "2026"}, {"id": "tt32909364", "type": "movie", "name": "Mookuthi Amman 2", "poster": "https://images.metahub.space/poster/small/tt32909364/img", "background": "https://images.metahub.space/background/medium/tt32909364/img", "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.", "releaseInfo": "2026"}, {"id": "tt39390582", "type": "movie", "name": "Hanuman Ansh", "poster": "https://images.metahub.space/poster/small/tt39390582/img", "background": "https://images.metahub.space/background/medium/tt39390582/img", "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.", "releaseInfo": "2026"}]}
+{
+ "metas": [
+  {
+   "id": "tt34515768",
+   "type": "movie",
+   "name": "O.M: Operation Mole",
+   "poster": "https://images.metahub.space/poster/small/tt34515768/img",
+   "background": "https://images.metahub.space/background/medium/tt34515768/img",
+   "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt41296534",
+   "type": "movie",
+   "name": "Melcow Pondicherry",
+   "poster": "https://images.metahub.space/poster/small/tt41296534/img",
+   "background": "https://images.metahub.space/background/medium/tt41296534/img",
+   "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt41687980",
+   "type": "movie",
+   "name": "Appa Kutty",
+   "poster": "https://images.metahub.space/poster/small/tt41687980/img",
+   "background": "https://images.metahub.space/background/medium/tt41687980/img",
+   "description": "A father battles through perilous circumstances to protect his daughter, with their deep emotional connection driving the action.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38123579",
+   "type": "movie",
+   "name": "Sathyavan Savithiri",
+   "poster": "https://images.metahub.space/poster/small/tt38123579/img",
+   "background": "https://images.metahub.space/background/medium/tt38123579/img",
+   "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt27988879",
+   "type": "movie",
+   "name": "Ramayana",
+   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
+   "background": "https://images.metahub.space/background/medium/tt27988879/img",
+   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38354266",
+   "type": "movie",
+   "name": "Chor Nikal Ke Bhaga 2",
+   "poster": "https://images.metahub.space/poster/small/tt38354266/img",
+   "background": "https://images.metahub.space/background/medium/tt38354266/img",
+   "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt49855692",
+   "type": "movie",
+   "name": "John Doe",
+   "poster": "https://images.metahub.space/poster/small/tt49855692/img",
+   "background": "https://images.metahub.space/background/medium/tt49855692/img",
+   "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39460608",
+   "type": "movie",
+   "name": "Aaram",
+   "poster": "https://images.metahub.space/poster/small/tt39460608/img",
+   "background": "https://images.metahub.space/background/medium/tt39460608/img",
+   "description": "An honest police officer finds himself ensnared in a web of guilt, fear, and moral conflict as institutional pressure and personal integrity collide.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt40855841",
+   "type": "movie",
+   "name": "Nayi Naveli",
+   "poster": "https://images.metahub.space/poster/small/tt40855841/img",
+   "background": "https://images.metahub.space/background/medium/tt40855841/img",
+   "description": "A picture-perfect bride transforms a chaotic Meerut household into paradise. But when her brother-in-law grows suspicious, he begins to wonder: is the ideal daughter-in-law actually an evil force from another world?",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43625955",
+   "type": "movie",
+   "name": "L&O - Law and Order",
+   "poster": "https://images.metahub.space/poster/small/tt43625955/img",
+   "background": "https://images.metahub.space/background/medium/tt43625955/img",
+   "description": "After losing his son to a drug empire, DYSP Balagopal joins four fearless recruits to take down the ruthless Pacha and his cartel. The return of legendary gangster Karikkamuri Shanmughan sets the stage for an explosive final showdown",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt24720644",
+   "type": "movie",
+   "name": "V3: Vindhya Victim Verdict",
+   "poster": "https://images.metahub.space/poster/small/tt24720644/img",
+   "background": "https://images.metahub.space/background/medium/tt24720644/img",
+   "description": "An ex-IAS officer is appointed to interrogate the police officials in charge of the encounter of five youngsters accused of raping and murdering a girl named Vindhya.",
+   "releaseInfo": "2023"
+  },
+  {
+   "id": "tt44878818",
+   "type": "movie",
+   "name": "Bouma 2026",
+   "poster": "https://images.metahub.space/poster/small/tt44878818/img",
+   "background": "https://images.metahub.space/background/medium/tt44878818/img",
+   "description": "Bound to an estate shrouded in tragic secrets, a struggling singer journeys to a place she barely remembers, only to find the line between her past and present blurring.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38192494",
+   "type": "movie",
+   "name": "Scene",
+   "poster": "https://images.metahub.space/poster/small/tt38192494/img",
+   "background": "https://images.metahub.space/background/medium/tt38192494/img",
+   "description": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt32909364",
+   "type": "movie",
+   "name": "Mookuthi Amman 2",
+   "poster": "https://images.metahub.space/poster/small/tt32909364/img",
+   "background": "https://images.metahub.space/background/medium/tt32909364/img",
+   "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
+   "releaseInfo": "2026"
+  }
+ ]
+}
