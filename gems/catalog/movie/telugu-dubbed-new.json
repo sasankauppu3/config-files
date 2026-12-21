@@ -73,15 +73,6 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt40855841",
-   "type": "movie",
-   "name": "Nayi Naveli",
-   "poster": "https://images.metahub.space/poster/small/tt40855841/img",
-   "background": "https://images.metahub.space/background/medium/tt40855841/img",
-   "description": "A picture-perfect bride transforms a chaotic Meerut household into paradise. But when her brother-in-law grows suspicious, he begins to wonder: is the ideal daughter-in-law actually an evil force from another world?",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "tt43625955",
    "type": "movie",
    "name": "L&O - Law and Order",
@@ -124,6 +115,121 @@
    "poster": "https://images.metahub.space/poster/small/tt32909364/img",
    "background": "https://images.metahub.space/background/medium/tt32909364/img",
    "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39390582",
+   "type": "movie",
+   "name": "Hanuman Ansh",
+   "poster": "https://images.metahub.space/poster/small/tt39390582/img",
+   "background": "https://images.metahub.space/background/medium/tt39390582/img",
+   "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43681681",
+   "type": "movie",
+   "name": "Enemy of the Smuggler",
+   "poster": "https://live.metahub.space/poster/small/tt43681681/img",
+   "background": "https://live.metahub.space/background/medium/tt43681681/img",
+   "description": "Amar and his friend Dheena make a living doing odd jobs around Chennai port. Burdened by debt, Amar faces losing the house his late father built, where he lives with his mother. He and Dheena approach Lingam, a local smuggling boss, hoping to earn enough money to recover the property. Using stolen customs login details and forged clearance documents, the friends help Lingam move containers through the port. Then Lingam is entrusted with clearing a container carrying 3,000 kilograms of heroin through Mundra port in Gujarat, where a newly appointed customs officer, Murali Krishna, has tightened checks on smuggling.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39239818",
+   "type": "movie",
+   "name": "Haiku",
+   "poster": "https://live.metahub.space/poster/small/tt39239818/img",
+   "background": "https://live.metahub.space/background/medium/tt39239818/img",
+   "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39195686",
+   "type": "movie",
+   "name": "Saayavanam",
+   "poster": "https://live.metahub.space/poster/small/tt39195686/img",
+   "background": "https://live.metahub.space/background/medium/tt39195686/img",
+   "description": "Sita tries to live an honest and truthful life following all religious and social norms of her upbringing while unraveling the true agenda of men around her. In this process, she emerges victorious as a strong and brave woman.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt27512908",
+   "type": "movie",
+   "name": "The Third Murder",
+   "poster": "https://live.metahub.space/poster/small/tt27512908/img",
+   "background": "https://live.metahub.space/background/medium/tt27512908/img",
+   "description": "When businessman Boban is murdered in the same manner as drug peddler Justin, DYSP Christy brings in ex-cop Swamy, an expert in serial killer cases. Their investigation leads to Aditya, a troubled teenager caught in conflict with his eccentric father, as hidden motives emerge and a deadly hunt begins to stop a third murder.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt40856286",
+   "type": "movie",
+   "name": "Vibe",
+   "poster": "https://images.metahub.space/poster/small/tt40856286/img",
+   "background": "https://images.metahub.space/background/medium/tt40856286/img",
+   "description": "Two hapless friends who can barely manage their own lives accidentally stumble upon a terrorist plot and suddenly find themselves responsible for saving the nation despite being completely unprepared for the task.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt33318732",
+   "type": "movie",
+   "name": "Jailer 2",
+   "poster": "https://images.metahub.space/poster/small/tt33318732/img",
+   "background": "https://images.metahub.space/background/medium/tt33318732/img",
+   "description": "A retired officer's peaceful life is disrupted when a dangerous criminal organization threatens his family. He must use his skills one final time to protect his loved ones and preserve his legacy.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt34284946",
+   "type": "movie",
+   "name": "I'm Game",
+   "poster": "https://images.metahub.space/poster/small/tt34284946/img",
+   "background": "https://images.metahub.space/background/medium/tt34284946/img",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt44090278",
+   "type": "movie",
+   "name": "Baththa",
+   "poster": "https://images.metahub.space/poster/small/tt44090278/img",
+   "background": "https://images.metahub.space/background/medium/tt44090278/img",
+   "description": "In 1986 Madras, a timid eight-year-old boy accidentally locks a feared criminal inside a school restroom. As the man faces hunger and isolation, an unexpected friendship forms between them, transforming both their lives.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39239754",
+   "type": "movie",
+   "name": "Sigma",
+   "poster": "https://live.metahub.space/poster/small/tt39239754/img",
+   "background": "https://live.metahub.space/background/medium/tt39239754/img",
+   "description": "A daring treasure hunter throws caution to the wind, outwitting deadly traps and treacherous allies with sheer nerve and cunning.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38990864",
+   "type": "movie",
+   "name": "Dhoomakethu",
+   "poster": "https://images.metahub.space/poster/small/tt38990864/img",
+   "background": "https://images.metahub.space/background/medium/tt38990864/img",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38915678",
+   "type": "movie",
+   "name": "Dorothy",
+   "poster": "https://images.metahub.space/poster/small/tt38915678/img",
+   "background": "https://images.metahub.space/background/medium/tt38915678/img",
+   "description": "Set in a world shaped by caste, violence, and toxic masculinity, two friends grow up inseparable in rural Tamil Nadu. Their lives are transformed by the arrival of Dorothy, a woman whose compassion challenges the world around them.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37535100",
+   "type": "movie",
+   "name": "Bethlehem Kudumba Unit",
+   "poster": "https://images.metahub.space/poster/small/tt37535100/img",
+   "background": "https://images.metahub.space/background/medium/tt37535100/img",
+   "description": "Follows a couple with a significant age difference as they navigate their romantic relationship.",
    "releaseInfo": "2026"
   }
  ]
