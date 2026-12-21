@@ -1,12 +1,10 @@
 {
  "metas": [
   {
-   "id": "tt35279341",
+   "id": "tt47656914",
    "type": "movie",
-   "name": "Dark Chocolate",
-   "poster": "https://live.metahub.space/poster/small/tt35279341/img",
-   "background": "https://live.metahub.space/background/medium/tt35279341/img",
-   "description": "Fire Star Yagna, a fading movie star, invites the three most influential people from his past to his house, only to declare that they are figments of his imagination. Determined to eliminate them and restore his crumbling reality, Yagna enters a psychological battle of wit, fear, and existential dread. The lines between truth and delusion blur forcing him to confront his own sanity.",
+   "name": "Killer",
+   "description": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
    "releaseInfo": "2026"
   },
   {
@@ -30,6 +28,15 @@
    "poster": "https://live.metahub.space/poster/small/tt37501891/img",
    "background": "https://live.metahub.space/background/medium/tt37501891/img",
    "description": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt35279341",
+   "type": "movie",
+   "name": "Dark Chocolate",
+   "poster": "https://live.metahub.space/poster/small/tt35279341/img",
+   "background": "https://live.metahub.space/background/medium/tt35279341/img",
+   "description": "Fire Star Yagna, a fading movie star, invites the three most influential people from his past to his house, only to declare that they are figments of his imagination. Determined to eliminate them and restore his crumbling reality, Yagna enters a psychological battle of wit, fear, and existential dread. The lines between truth and delusion blur forcing him to confront his own sanity.",
    "releaseInfo": "2026"
   },
   {
@@ -65,6 +72,15 @@
    }
   },
   {
+   "id": "tt45152661",
+   "type": "movie",
+   "name": "Rayavalasa",
+   "poster": "https://live.metahub.space/poster/small/tt45152661/img",
+   "background": "https://live.metahub.space/background/medium/tt45152661/img",
+   "description": "Raju, a kind-hearted young man who lives with his grandmother, cherishes his friendships and leads a simple life while carrying the emotional burden of his parents' tragic past. His peaceful world takes an unexpected turn when Rani, the village president's daughter, returns from the city with a dream of establishing a school for the village children. As their destinies become intertwined, long-standing political rivalries, jealousy, ego, and hidden agendas begin to disrupt the harmony of the village.",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt45643304",
    "imdb_id": "tt45643304",
    "type": "movie",
@@ -79,15 +95,6 @@
    }
   },
   {
-   "id": "tt43089752",
-   "type": "movie",
-   "name": "Summer Holidays",
-   "poster": "https://live.metahub.space/poster/small/tt43089752/img",
-   "background": "https://live.metahub.space/background/medium/tt43089752/img",
-   "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond.",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "tt51297349",
    "imdb_id": "tt51297349",
    "type": "movie",
@@ -100,6 +107,15 @@
     "defaultVideoId": "tt51297349",
     "hasScheduledVideos": false
    }
+  },
+  {
+   "id": "tt43089752",
+   "type": "movie",
+   "name": "Summer Holidays",
+   "poster": "https://live.metahub.space/poster/small/tt43089752/img",
+   "background": "https://live.metahub.space/background/medium/tt43089752/img",
+   "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond.",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt37563690",
@@ -128,6 +144,151 @@
     "defaultVideoId": "tt43056433",
     "hasScheduledVideos": false
    }
+  },
+  {
+   "id": "tt30768979",
+   "type": "movie",
+   "name": "Aadarsha Kutumbam House No: 47 - AK 47",
+   "poster": "https://images.metahub.space/poster/small/tt30768979/img",
+   "background": "https://images.metahub.space/background/medium/tt30768979/img",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37645628",
+   "type": "movie",
+   "name": "Garividi Lakshmi",
+   "poster": "https://live.metahub.space/poster/small/tt37645628/img",
+   "background": "https://live.metahub.space/background/medium/tt37645628/img",
+   "description": "A gifted folk singer from North Andhra rises to fame through her captivating voice and Burra Katha performances, only to mysteriously disappear at the height of her popularity. Years later, a man sets out to unravel the mystery. What happened to Garividi Lakshmi?",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38984184",
+   "type": "movie",
+   "name": "418",
+   "poster": "https://images.metahub.space/poster/small/tt38984184/img",
+   "background": "https://images.metahub.space/background/medium/tt38984184/img",
+   "description": "Some doors should never be opened.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39000001",
+   "type": "movie",
+   "name": "Anumana Pakshi",
+   "poster": "https://live.metahub.space/poster/small/tt39000001/img",
+   "background": "https://live.metahub.space/background/medium/tt39000001/img",
+   "description": "Follows a man whose parents want to send him away as a house husband. A girl falls in love with him, but the story takes an unexpected turn involving investigation thriller elements.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt39309264",
+   "type": "movie",
+   "name": "Crazy Kalyanam",
+   "poster": "https://live.metahub.space/poster/small/tt39309264/img",
+   "background": "https://live.metahub.space/background/medium/tt39309264/img",
+   "description": "The story focuses on a village girl, played by Anupama Parameswaran, who faces struggles regarding her inability to get married, which drives the comedic and family-oriented plot.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt29566386",
+   "type": "movie",
+   "name": "Gelupu Geetha Datithe",
+   "releaseInfo": "2022"
+  },
+  {
+   "id": "tt42655940",
+   "type": "movie",
+   "name": "Happy Journey",
+   "poster": "https://live.metahub.space/poster/small/tt42655940/img",
+   "background": "https://live.metahub.space/background/medium/tt42655940/img",
+   "description": "Seven women from different generations leave their daily routines behind for a spontaneous getaway that sparks a journey of friendship and self-discovery.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt32324552",
+   "type": "movie",
+   "name": "Ranabaali",
+   "poster": "https://images.metahub.space/poster/small/tt32324552/img",
+   "background": "https://images.metahub.space/background/medium/tt32324552/img",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt43716419",
+   "type": "movie",
+   "name": "Baa Baa Black Sheep",
+   "description": "A single misplaced object sets off a wild 24-hour chain reaction, sweeping six strangers into chaotic fun. As it changes hands, petty blunders and comic mix-ups collide, forging unexpected connections that upend all their lives forever.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt41221277",
+   "type": "movie",
+   "name": "Anakapalli",
+   "poster": "https://live.metahub.space/poster/small/tt41221277/img",
+   "background": "https://live.metahub.space/background/medium/tt41221277/img",
+   "description": "In rural Anakapalli, a young man enters the criminal underworld under a feared gangster. When love arrives, he faces a choice between power, loyalty, and his former dreams in this tale of action and destiny.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt31841170",
+   "type": "movie",
+   "name": "Don't Trouble the Trouble",
+   "poster": "https://live.metahub.space/poster/small/tt31841170/img",
+   "background": "https://live.metahub.space/background/medium/tt31841170/img",
+   "description": "Suri, a magician, accidentally makes a young girl vanish with a spell. The girl, revealed to be a genie who grants wishes, explores the city and unleashes her powers when angered.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt32089596",
+   "type": "movie",
+   "name": "Comrade Kalyan",
+   "poster": "https://live.metahub.space/poster/small/tt32089596/img",
+   "background": "https://live.metahub.space/background/medium/tt32089596/img",
+   "description": "In a naxal-dominated village on the Andhra-Odisha border, a theatre owner uses communist sentiment to keep his old cinema running. He joins the naxals and kidnaps a leader, setting off a chain of events.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt31969655",
+   "type": "movie",
+   "name": "The Paradise",
+   "poster": "https://images.metahub.space/poster/small/tt31969655/img",
+   "background": "https://images.metahub.space/background/medium/tt31969655/img",
+   "description": "In 1980s Secunderabad, a marginalized tribe battles discrimination and fights for citizenship under an unexpected leader's guidance, challenging systemic oppression.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt42602688",
+   "type": "movie",
+   "name": "Naa Wife Missing",
+   "poster": "https://live.metahub.space/poster/small/tt42602688/img",
+   "background": "https://live.metahub.space/background/medium/tt42602688/img",
+   "description": "A newly married couple's happy life takes a mysterious turn when the wife suddenly disappears. As the husband seeks help, doubts about her past and hidden secrets begin to surface.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt30858568",
+   "type": "movie",
+   "name": "Mirai",
+   "poster": "https://images.metahub.space/poster/small/tt30858568/img",
+   "background": "https://images.metahub.space/background/medium/tt30858568/img",
+   "description": "A warrior is tasked with the protection nine sacred scriptures that can turn any mortal into a deity.",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt35448218",
+   "type": "movie",
+   "name": "Epic: First Semester",
+   "poster": "https://live.metahub.space/poster/small/tt35448218/img",
+   "background": "https://live.metahub.space/background/medium/tt35448218/img",
+   "description": "Far from home, Aditya wrestles with family expectations, cultural differences and loneliness while studying in London \u2013 until he meets the lively Kadali.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt37537243",
+   "type": "movie",
+   "name": "Maremma",
+   "poster": "https://images.metahub.space/poster/small/tt37537243/img",
+   "background": "https://images.metahub.space/background/medium/tt37537243/img",
+   "releaseInfo": "2026"
   }
  ]
 }
