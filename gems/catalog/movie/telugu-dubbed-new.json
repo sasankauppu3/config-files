@@ -1,6 +1,15 @@
 {
  "metas": [
   {
+   "id": "tt23577326",
+   "type": "movie",
+   "name": "I Am Kathalan",
+   "poster": "https://images.metahub.space/poster/small/tt23577326/img",
+   "background": "https://images.metahub.space/background/medium/tt23577326/img",
+   "description": "A college student decides to hack into the security system of a company owned by his ex-girlfriend's father.",
+   "releaseInfo": "2024"
+  },
+  {
    "id": "tt34515768",
    "type": "movie",
    "name": "O.M: Operation Mole",
