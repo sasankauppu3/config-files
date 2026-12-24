@@ -1,6 +1,24 @@
 {
  "metas": [
   {
+   "id": "tt38866383",
+   "type": "movie",
+   "name": "Adhure Hum Adhure Tum",
+   "poster": "https://live.metahub.space/poster/small/tt38866383/img",
+   "background": "https://live.metahub.space/background/medium/tt38866383/img",
+   "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt46065968",
+   "type": "movie",
+   "name": "Pehla Pyaar Doosri Baar",
+   "poster": "https://live.metahub.space/poster/small/tt46065968/img",
+   "background": "https://live.metahub.space/background/medium/tt46065968/img",
+   "description": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt33321821",
    "type": "movie",
    "name": "Tu Hai Meri Kiran",
@@ -132,7 +150,7 @@
    "name": "The Vvaan: Force of the Forrest",
    "poster": "https://live.metahub.space/poster/small/tt34498564/img",
    "background": "https://live.metahub.space/background/medium/tt34498564/img",
-   "description": "A rational urban man defies his ancestral forbidden forest and awakens a divine goddess, only to realise that not only do some powers exist beyond logic but he must rise as the village\u2019s only saviour to protect his people from annihilation.",
+   "description": "A rational urban man defies his ancestral forbidden forest and awakens a divine goddess, only to realise that not only do some powers exist beyond logic but he must rise as the village’s only saviour to protect his people from annihilation.",
    "releaseInfo": "2026"
   },
   {
@@ -202,7 +220,7 @@
    "name": "Meethe Mein Kya Hai",
    "poster": "https://live.metahub.space/poster/small/tt39536070/img",
    "background": "https://live.metahub.space/background/medium/tt39536070/img",
-   "description": "A young widower's grief eases at a joyful Diwali reunion \u2014 until his sister's surprise marriage throws the family into chaos.",
+   "description": "A young widower's grief eases at a joyful Diwali reunion — until his sister's surprise marriage throws the family into chaos.",
    "releaseInfo": "2026"
   },
   {
@@ -265,16 +283,7 @@
    "name": "Don't Be Shy",
    "poster": "https://live.metahub.space/poster/small/tt39528902/img",
    "background": "https://live.metahub.space/background/medium/tt39528902/img",
-   "description": "Quintessential Mean Girl, Shyamili \u2018Shy\u2019 Das, finds herself suddenly relegated to Loser-ville when Mayank, her boyfriend of three years, suddenly dumps her. But Shy, all set to get her revenge, finds herself falling into friendship and compassion with someone unexpected\u2026 Mayank\u2019s new girlfriend - Tara.",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt37544992",
-   "type": "movie",
-   "name": "Baby Do Die Do",
-   "poster": "https://live.metahub.space/poster/small/tt37544992/img",
-   "background": "https://live.metahub.space/background/medium/tt37544992/img",
-   "description": "A deaf and mute serial killer in Mumbai can only hear her dead sister's voice as she commits murders for mysterious reasons.",
+   "description": "Quintessential Mean Girl, Shyamili ‘Shy’ Das, finds herself suddenly relegated to Loser-ville when Mayank, her boyfriend of three years, suddenly dumps her. But Shy, all set to get her revenge, finds herself falling into friendship and compassion with someone unexpected… Mayank’s new girlfriend - Tara.",
    "releaseInfo": "2026"
   }
  ]
