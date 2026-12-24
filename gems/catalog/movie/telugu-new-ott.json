@@ -1,13 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt47656914",
-   "type": "movie",
-   "name": "Killer",
-   "description": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "tt33044571",
    "imdb_id": "tt33044571",
    "type": "movie",
@@ -20,6 +13,22 @@
     "defaultVideoId": "tt33044571",
     "hasScheduledVideos": false
    }
+  },
+  {
+   "id": "tt27730178",
+   "type": "movie",
+   "name": "G.O.A.T",
+   "poster": "https://live.metahub.space/poster/small/tt27730178/img",
+   "background": "https://live.metahub.space/background/medium/tt27730178/img",
+   "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt47656914",
+   "type": "movie",
+   "name": "Killer",
+   "description": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt37501891",
@@ -279,7 +288,7 @@
    "name": "Epic: First Semester",
    "poster": "https://live.metahub.space/poster/small/tt35448218/img",
    "background": "https://live.metahub.space/background/medium/tt35448218/img",
-   "description": "Far from home, Aditya wrestles with family expectations, cultural differences and loneliness while studying in London \u2013 until he meets the lively Kadali.",
+   "description": "Far from home, Aditya wrestles with family expectations, cultural differences and loneliness while studying in London – until he meets the lively Kadali.",
    "releaseInfo": "2026"
   },
   {
