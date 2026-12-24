@@ -1,6 +1,33 @@
 {
  "metas": [
   {
+   "id": "tt44090225",
+   "type": "movie",
+   "name": "Hail Mary",
+   "poster": "https://live.metahub.space/poster/small/tt44090225/img",
+   "background": "https://live.metahub.space/background/medium/tt44090225/img",
+   "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt32915949",
+   "type": "movie",
+   "name": "Udumbanchola Vision",
+   "poster": "https://live.metahub.space/poster/small/tt32915949/img",
+   "background": "https://live.metahub.space/background/medium/tt32915949/img",
+   "description": "When album designer Midhun takes over a struggling local TV channel, he uncovers a deadly rivalry behind its downfall. Using secrets and manipulation, he rises to power, but his ambition quickly turns to greed. Just as he dominates the industry, a dangerous international threat emerges.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt32758159",
+   "type": "movie",
+   "name": "Once More",
+   "poster": "https://live.metahub.space/poster/small/tt32758159/img",
+   "background": "https://live.metahub.space/background/medium/tt32758159/img",
+   "description": "Raghu, a man caught up with a deep hold of grief comes across Anjali, who is spinning everything in her capacity to win him over. The love you gave away always comes back they say. In one way or other. Sometimes from a different human. This is a story of love coming back into the life of someone who doesn’t want to take it. A tale of second chances.. happy healing and bitter sweet closures.",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt23577326",
    "type": "movie",
    "name": "I Am Kathalan",
