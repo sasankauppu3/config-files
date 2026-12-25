@@ -1,6 +1,24 @@
 {
  "metas": [
   {
+   "id": "tt39139918",
+   "type": "movie",
+   "name": "Cosmic Samson",
+   "poster": "https://live.metahub.space/poster/small/tt39139918/img",
+   "background": "https://live.metahub.space/background/medium/tt39139918/img",
+   "description": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt32378175",
+   "type": "movie",
+   "name": "Haiwaan",
+   "poster": "https://live.metahub.space/poster/small/tt32378175/img",
+   "background": "https://live.metahub.space/background/medium/tt32378175/img",
+   "description": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt44090225",
    "type": "movie",
    "name": "Hail Mary",
@@ -25,6 +43,15 @@
    "poster": "https://live.metahub.space/poster/small/tt32758159/img",
    "background": "https://live.metahub.space/background/medium/tt32758159/img",
    "description": "Raghu, a man caught up with a deep hold of grief comes across Anjali, who is spinning everything in her capacity to win him over. The love you gave away always comes back they say. In one way or other. Sometimes from a different human. This is a story of love coming back into the life of someone who doesn’t want to take it. A tale of second chances.. happy healing and bitter sweet closures.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt38866383",
+   "type": "movie",
+   "name": "Adhure Hum Adhure Tum",
+   "poster": "https://live.metahub.space/poster/small/tt38866383/img",
+   "background": "https://live.metahub.space/background/medium/tt38866383/img",
+   "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
    "releaseInfo": "2026"
   },
   {
