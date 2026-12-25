@@ -1,48 +1,53 @@
 {
  "metas": [
   {
-   "id": "tt43738410",
+   "id": "tt33044571",
+   "imdb_id": "tt33044571",
    "type": "movie",
-   "name": "DNK",
-   "poster": "https://live.metahub.space/poster/small/tt43738410/img",
-   "background": "https://live.metahub.space/background/medium/tt43738410/img",
-   "description": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
+   "name": "Aakasamlo Oka Tara",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt33044571/img",
+   "background": "https://images.metahub.space/background/medium/tt33044571/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt33044571",
+    "hasScheduledVideos": false
+   }
+  },
+  {
+   "id": "tt32378175",
+   "type": "movie",
+   "name": "Haiwaan",
+   "poster": "https://live.metahub.space/poster/small/tt32378175/img",
+   "background": "https://live.metahub.space/background/medium/tt32378175/img",
+   "description": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt27050858",
+   "id": "tt36408401",
    "type": "movie",
-   "name": "Drishyam: The Conclusion",
-   "poster": "https://images.metahub.space/poster/small/tt27050858/img",
-   "background": "https://images.metahub.space/background/medium/tt27050858/img",
-   "description": "Follows the Salgaonkar family as they try to cover up a murder.",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "poster": "https://images.metahub.space/poster/small/tt36408401/img",
+   "background": "https://images.metahub.space/background/medium/tt36408401/img",
+   "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt28650488",
+   "id": "tt28666886",
    "type": "movie",
-   "name": "The Super Mario Galaxy Movie",
-   "poster": "https://images.metahub.space/poster/small/tt28650488/img",
-   "background": "https://images.metahub.space/background/medium/tt28650488/img",
-   "description": "Mario ventures into space, exploring cosmic worlds and tackling galactic challenges far from the familiar Mushroom Kingdom.",
+   "name": "Vrushakarma",
+   "poster": "https://live.metahub.space/poster/small/tt28666886/img",
+   "background": "https://live.metahub.space/background/medium/tt28666886/img",
+   "description": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt37501891",
+   "id": "tt38866383",
    "type": "movie",
-   "name": "ENE Repeat",
-   "poster": "https://live.metahub.space/poster/small/tt37501891/img",
-   "background": "https://live.metahub.space/background/medium/tt37501891/img",
-   "description": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt27988879",
-   "type": "movie",
-   "name": "Ramayana",
-   "poster": "https://images.metahub.space/poster/small/tt27988879/img",
-   "background": "https://images.metahub.space/background/medium/tt27988879/img",
-   "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+   "name": "Adhure Hum Adhure Tum",
+   "poster": "https://live.metahub.space/poster/small/tt38866383/img",
+   "background": "https://live.metahub.space/background/medium/tt38866383/img",
+   "description": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
    "releaseInfo": "2026"
   },
   {
@@ -51,25 +56,25 @@
    "name": "Ray Gunn",
    "poster": "https://images.metahub.space/poster/small/tt18270542/img",
    "background": "https://images.metahub.space/background/medium/tt18270542/img",
-   "description": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
+   "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt35279341",
+   "id": "tt27730178",
    "type": "movie",
-   "name": "Dark Chocolate",
-   "poster": "https://live.metahub.space/poster/small/tt35279341/img",
-   "background": "https://live.metahub.space/background/medium/tt35279341/img",
-   "description": "Fire Star Yagna, a fading movie star, invites the three most influential people from his past to his house, only to declare that they are figments of his imagination. Determined to eliminate them and restore his crumbling reality, Yagna enters a psychological battle of wit, fear, and existential dread. The lines between truth and delusion blur forcing him to confront his own sanity.",
+   "name": "G.O.A.T",
+   "poster": "https://live.metahub.space/poster/small/tt27730178/img",
+   "background": "https://live.metahub.space/background/medium/tt27730178/img",
+   "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt38354266",
+   "id": "tt46065968",
    "type": "movie",
-   "name": "Chor Nikal Ke Bhaga 2",
-   "poster": "https://live.metahub.space/poster/small/tt38354266/img",
-   "background": "https://live.metahub.space/background/medium/tt38354266/img",
-   "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+   "name": "Pehla Pyaar Doosri Baar",
+   "poster": "https://live.metahub.space/poster/small/tt46065968/img",
+   "background": "https://live.metahub.space/background/medium/tt46065968/img",
+   "description": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
    "releaseInfo": "2026"
   },
   {
@@ -82,30 +87,28 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt43089752",
+   "id": "tt47656914",
    "type": "movie",
-   "name": "Summer Holidays",
-   "poster": "https://live.metahub.space/poster/small/tt43089752/img",
-   "background": "https://live.metahub.space/background/medium/tt43089752/img",
-   "description": "A city boy's summer at his grandparents' Godavari village transforms when he befriends a spirited local paper boy. Together they explore rural life through adventures that forge an unforgettable childhood bond.",
+   "name": "Killer",
+   "description": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt52595848",
+   "id": "tt33321821",
    "type": "movie",
-   "name": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
-   "poster": "https://live.metahub.space/poster/small/tt52595848/img",
-   "background": "https://live.metahub.space/background/medium/tt52595848/img",
-   "description": "It delves into a fraud case allegedly worth 200 Indian rupees and the network of connections involving Bollywood celebrities and politics.",
+   "name": "Tu Hai Meri Kiran",
+   "poster": "https://live.metahub.space/poster/small/tt33321821/img",
+   "background": "https://live.metahub.space/background/medium/tt33321821/img",
+   "description": "What starts as a real connection for her turns into his all-consuming obsession. As love darkens, the boundary between devotion and danger fades.",
    "releaseInfo": "2026"
   },
   {
-   "id": "tt32357218",
+   "id": "tt32612507",
    "type": "movie",
-   "name": "Shelter",
-   "poster": "https://images.metahub.space/poster/small/tt32357218/img",
-   "background": "https://images.metahub.space/background/medium/tt32357218/img",
-   "description": "A reclusive former government assassin finds his forced isolation shattered when a stranded supply girl triggers a lethal tracking system, forcing him to defend her against his old handler's relentless execution squads.",
+   "name": "Lee Cronin's The Mummy",
+   "poster": "https://images.metahub.space/poster/small/tt32612507/img",
+   "background": "https://images.metahub.space/background/medium/tt32612507/img",
+   "description": "Eight years after her sudden disappearance in Egypt, a severely traumatized teenager is returned to her shattered family in New Mexico, triggering a visceral nightmare as they realize she is hosting an ancient, demonic parasite.",
    "releaseInfo": "2026"
   }
  ]
