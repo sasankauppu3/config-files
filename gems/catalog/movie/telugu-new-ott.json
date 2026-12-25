@@ -4,7 +4,7 @@
    "id": "tt33044571",
    "imdb_id": "tt33044571",
    "type": "movie",
-   "name": "Aakasamlo Oka Tara (CAM)",
+   "name": "Aakasamlo Oka Tara",
    "releaseInfo": "2026",
    "poster": "https://images.metahub.space/poster/small/tt33044571/img",
    "background": "https://images.metahub.space/background/medium/tt33044571/img",
@@ -13,6 +13,15 @@
     "defaultVideoId": "tt33044571",
     "hasScheduledVideos": false
    }
+  },
+  {
+   "id": "tt28666886",
+   "type": "movie",
+   "name": "Vrushakarma",
+   "poster": "https://live.metahub.space/poster/small/tt28666886/img",
+   "background": "https://live.metahub.space/background/medium/tt28666886/img",
+   "description": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt27730178",
