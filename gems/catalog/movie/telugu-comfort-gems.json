@@ -1,6 +1,33 @@
 {
  "metas": [
   {
+   "id": "tt2926068",
+   "type": "movie",
+   "name": "Manam",
+   "poster": "https://images.metahub.space/poster/small/tt2926068/img",
+   "background": "https://images.metahub.space/background/medium/tt2926068/img",
+   "description": "Through reincarnation, family members are able to cross generations and meddle in each others' lives.",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt3142764",
+   "type": "movie",
+   "name": "Race Gurram",
+   "poster": "https://images.metahub.space/poster/small/tt3142764/img",
+   "background": "https://images.metahub.space/background/medium/tt3142764/img",
+   "description": "Two brothers have two different approaches to life. While one brother follows rules and regulations, the other does things his own way.",
+   "releaseInfo": "2014"
+  },
+  {
+   "id": "tt4727512",
+   "type": "movie",
+   "name": "Srimanthudu",
+   "poster": "https://images.metahub.space/poster/small/tt4727512/img",
+   "background": "https://images.metahub.space/background/medium/tt4727512/img",
+   "description": "Harsha, a multi-millionaire's heir who has everything, still feels that there is something missing in his life. In an attempt to fill the void, he adopts a village to bring change in the people.",
+   "releaseInfo": "2015"
+  },
+  {
    "id": "tt9537292",
    "type": "movie",
    "name": "Ala Vaikunthapurramuloo",
@@ -152,33 +179,6 @@
    "background": "https://images.metahub.space/background/medium/tt7465992/img",
    "description": "Biography of Savitri, an actress from South India movie industry, who ruled the industry for two decades during 50s and 60s.",
    "releaseInfo": "2018"
-  },
-  {
-   "id": "tt8948790",
-   "type": "movie",
-   "name": "Jersey",
-   "poster": "https://images.metahub.space/poster/small/tt8948790/img",
-   "background": "https://images.metahub.space/background/medium/tt8948790/img",
-   "description": "A failed cricketer decides to revive his cricketing career in his late 30's despite everyone being skeptical of his ability to do so.",
-   "releaseInfo": "2019"
-  },
-  {
-   "id": "tt2258337",
-   "type": "movie",
-   "name": "Eega",
-   "poster": "https://images.metahub.space/poster/small/tt2258337/img",
-   "background": "https://images.metahub.space/background/medium/tt2258337/img",
-   "description": "Nani loves Bindu but is killed by a jealous Sudeep, who lusts after Bindu. Nani is reincarnated as a fly and decides to avenge his death. He teams up with Bindu to make Sudeep's life a living hell.",
-   "releaseInfo": "2012"
-  },
-  {
-   "id": "tt1756476",
-   "type": "movie",
-   "name": "Dookudu",
-   "poster": "https://images.metahub.space/poster/small/tt1756476/img",
-   "background": "https://images.metahub.space/background/medium/tt1756476/img",
-   "description": "Ajay, (Mahesh Babu) an undercover cop, is assigned to catch a dangerous mafia don with whom he has a personal score to settle.",
-   "releaseInfo": "2011"
   }
  ]
 }
