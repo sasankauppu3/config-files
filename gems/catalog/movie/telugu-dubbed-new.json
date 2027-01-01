@@ -1,6 +1,33 @@
 {
  "metas": [
   {
+   "id": "tt40919730",
+   "type": "movie",
+   "name": "Mayan - Chapter 1",
+   "poster": "https://live.metahub.space/poster/small/tt40919730/img",
+   "background": "https://live.metahub.space/background/medium/tt40919730/img",
+   "description": "Jeson, a struggling police officer investigates a mysterious case and must confront reverse worshippers who travel through society's dark paths.",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "tt35742406",
+   "type": "movie",
+   "name": "Red Flower",
+   "poster": "https://live.metahub.space/poster/small/tt35742406/img",
+   "background": "https://live.metahub.space/background/medium/tt35742406/img",
+   "description": "Military legacy drives twin brothers in 2047 India. Their paths divide when one receives a classified assignment, while rejection leads his brother to join opposing forces",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "tt46983421",
+   "type": "movie",
+   "name": "Deluxe",
+   "poster": "https://live.metahub.space/poster/small/tt46983421/img",
+   "background": "https://live.metahub.space/background/medium/tt46983421/img",
+   "description": "Love, loyalty, desire, and survival collide across three women's lives when Radha's husband returns unannounced, Dhanalakshmi battles society's judgment for her family, and Sowmya meets Kavin on a rainy night before their paths cross.",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "tt39164868",
    "type": "movie",
    "name": "Hello Kadhal",
@@ -293,15 +320,6 @@
    "poster": "https://images.metahub.space/poster/small/tt38915678/img",
    "background": "https://images.metahub.space/background/medium/tt38915678/img",
    "description": "Set in a world shaped by caste, violence, and toxic masculinity, two friends grow up inseparable in rural Tamil Nadu. Their lives are transformed by the arrival of Dorothy, a woman whose compassion challenges the world around them.",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "tt37535100",
-   "type": "movie",
-   "name": "Bethlehem Kudumba Unit",
-   "poster": "https://images.metahub.space/poster/small/tt37535100/img",
-   "background": "https://images.metahub.space/background/medium/tt37535100/img",
-   "description": "Follows a couple with a significant age difference as they navigate their romantic relationship.",
    "releaseInfo": "2026"
   }
  ]
