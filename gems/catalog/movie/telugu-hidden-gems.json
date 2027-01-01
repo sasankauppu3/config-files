@@ -1,6 +1,43 @@
 {
  "metas": [
   {
+   "id": "tt11490170",
+   "imdb_id": "tt11490170",
+   "type": "movie",
+   "name": "HIT",
+   "releaseInfo": "2020",
+   "poster": "https://images.metahub.space/poster/small/tt11490170/img",
+   "background": "https://images.metahub.space/background/medium/tt11490170/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt11490170",
+    "hasScheduledVideos": false
+   }
+  },
+  {
+   "id": "tt11469744",
+   "imdb_id": "tt11469744",
+   "type": "movie",
+   "name": "Mathu Vadalara",
+   "releaseInfo": "2019",
+   "poster": "https://images.metahub.space/poster/small/tt11469744/img",
+   "background": "https://images.metahub.space/background/medium/tt11469744/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt11469744",
+    "hasScheduledVideos": false
+   }
+  },
+  {
+   "id": "tt6980546",
+   "type": "movie",
+   "name": "Bharath Ane Nenu",
+   "poster": "https://images.metahub.space/poster/small/tt6980546/img",
+   "background": "https://images.metahub.space/background/medium/tt6980546/img",
+   "description": "Bharat, a young graduate who becomes the C.M of Andhra Pradesh (pre-div) after his father's demise without any political knowledge, faces challenges in the process of reforming the society.",
+   "releaseInfo": "2018"
+  },
+  {
    "id": "tt13528564",
    "type": "movie",
    "name": "Ante Sundharaniki",
@@ -152,33 +189,6 @@
    "background": "https://live.metahub.space/background/medium/tt11506054/img",
    "description": "Defeated and humiliated in a fight while trying to defuse a conflict among his fellow villagers, a photographer vows revenge on his attacker.",
    "releaseInfo": "2020"
-  },
-  {
-   "id": "tt11306376",
-   "type": "movie",
-   "name": "Jathi Ratnalu",
-   "poster": "https://images.metahub.space/poster/small/tt11306376/img",
-   "background": "https://images.metahub.space/background/medium/tt11306376/img",
-   "description": "The plot revolves around the three prisoners. They get released and plan for a happy life outside. Things take a new turn and bring in a twist. Can they find happiness and love now?",
-   "releaseInfo": "2021"
-  },
-  {
-   "id": "tt26690825",
-   "type": "movie",
-   "name": "Balagam",
-   "poster": "https://images.metahub.space/poster/small/tt26690825/img",
-   "background": "https://images.metahub.space/background/medium/tt26690825/img",
-   "description": "Balagam is set in a village in Telangana and it revolves around the after effects on a family and its relations, both with the village folks and among themselves, after the jovial patriarch of the family suddenly passes away.",
-   "releaseInfo": "2023"
-  },
-  {
-   "id": "tt14252742",
-   "type": "movie",
-   "name": "Ek Mini Katha",
-   "poster": "https://live.metahub.space/poster/small/tt14252742/img",
-   "background": "https://live.metahub.space/background/medium/tt14252742/img",
-   "description": "Santosh suffers from a psychological problem that causes him to be insecure about his size. Struggling to find a solution, he erases the idea of marriage altogether until he meets Amrutha, with whom he falls in love.",
-   "releaseInfo": "2021"
   }
  ]
 }
