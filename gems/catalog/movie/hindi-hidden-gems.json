@@ -1,6 +1,33 @@
 {
  "metas": [
   {
+   "id": "tt8108198",
+   "type": "movie",
+   "name": "Andhadhun",
+   "poster": "https://images.metahub.space/poster/small/tt8108198/img",
+   "background": "https://images.metahub.space/background/medium/tt8108198/img",
+   "description": "A series of mysterious events change the life of a blind pianist, who must now report a crime that he should technically know nothing of.",
+   "releaseInfo": "2018"
+  },
+  {
+   "id": "tt10324144",
+   "type": "movie",
+   "name": "Article 15",
+   "poster": "https://images.metahub.space/poster/small/tt10324144/img",
+   "background": "https://images.metahub.space/background/medium/tt10324144/img",
+   "description": "In the rural heartlands of India, an upright police officer sets out on a crusade against violent caste-based crimes and discrimination.",
+   "releaseInfo": "2019"
+  },
+  {
+   "id": "tt21626284",
+   "type": "movie",
+   "name": "Lost Ladies",
+   "poster": "https://images.metahub.space/poster/small/tt21626284/img",
+   "background": "https://images.metahub.space/background/medium/tt21626284/img",
+   "description": "The misadventures of two young brides who get lost from the same train. From mistaken identities to laugh-out-aloud escapades, the ensuing chaos guarantees laughter galore and heartwarming moments.",
+   "releaseInfo": "2024"
+  },
+  {
    "id": "tt11423784",
    "type": "movie",
    "name": "The Disciple",
@@ -152,33 +179,6 @@
    "background": "https://images.metahub.space/background/medium/tt2361746/img",
    "description": "An unlikely love triangle unfolds when married professor, Shyam, has an illicit affair with his student, Sandhya, who in turn is trying to be wooed by her classmate Kamal. Haraamkhor is a prohibited love story witnessed by two adolescents.",
    "releaseInfo": "2015"
-  },
-  {
-   "id": "tt0466460",
-   "type": "movie",
-   "name": "Khosla Ka Ghosla!",
-   "poster": "https://images.metahub.space/poster/small/tt0466460/img",
-   "background": "https://images.metahub.space/background/medium/tt0466460/img",
-   "description": "A Delhi-based retired middle-class man tries half-heartedly to get his land back from a swindling property dealer with the help of his sons and their friends.",
-   "releaseInfo": "2006"
-  },
-  {
-   "id": "tt1292703",
-   "type": "movie",
-   "name": "Oye Lucky! Lucky Oye!",
-   "poster": "https://images.metahub.space/poster/small/tt1292703/img",
-   "background": "https://images.metahub.space/background/medium/tt1292703/img",
-   "description": "Lovinder Singh, a thief now in custody and facing trial, reflects on his life of crime while the press reflect on how he managed to get away with so much before being arrested.",
-   "releaseInfo": "2008"
-  },
-  {
-   "id": "tt1434447",
-   "type": "movie",
-   "name": "Rocket Singh",
-   "poster": "https://images.metahub.space/poster/small/tt1434447/img",
-   "background": "https://images.metahub.space/background/medium/tt1434447/img",
-   "description": "A story of a fresh graduate trying to find a balance between the maddening demands of the 'professional' way, and the way of his heart.",
-   "releaseInfo": "2009"
   }
  ]
 }
