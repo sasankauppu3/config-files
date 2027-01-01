@@ -1,18 +1,13 @@
 {
  "metas": [
   {
-   "id": "tt33044571",
-   "imdb_id": "tt33044571",
+   "id": "tt43731538",
    "type": "movie",
-   "name": "Aakasamlo Oka Tara",
-   "releaseInfo": "2026",
-   "poster": "https://images.metahub.space/poster/small/tt33044571/img",
-   "background": "https://images.metahub.space/background/medium/tt33044571/img",
-   "links": [],
-   "behaviorHints": {
-    "defaultVideoId": "tt33044571",
-    "hasScheduledVideos": false
-   }
+   "name": "Alias Rukmini",
+   "poster": "https://live.metahub.space/poster/small/tt43731538/img",
+   "background": "https://live.metahub.space/background/medium/tt43731538/img",
+   "description": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+   "releaseInfo": "2026"
   },
   {
    "id": "tt32378175",
@@ -33,12 +28,12 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt28666886",
+   "id": "tt39674554",
    "type": "movie",
-   "name": "Vrushakarma",
-   "poster": "https://live.metahub.space/poster/small/tt28666886/img",
-   "background": "https://live.metahub.space/background/medium/tt28666886/img",
-   "description": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+   "name": "Sahaa - Life of Sanju",
+   "poster": "https://live.metahub.space/poster/small/tt39674554/img",
+   "background": "https://live.metahub.space/background/medium/tt39674554/img",
+   "description": "Sanju's journey from childhood to adulthood takes an emotional turn when he meets a young woman named Sahaa, whose presence awakens nostalgic memories from his past.",
    "releaseInfo": "2026"
   },
   {
@@ -60,13 +55,18 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt27730178",
+   "id": "tt52803314",
+   "imdb_id": "tt52803314",
    "type": "movie",
-   "name": "G.O.A.T",
-   "poster": "https://live.metahub.space/poster/small/tt27730178/img",
-   "background": "https://live.metahub.space/background/medium/tt27730178/img",
-   "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
-   "releaseInfo": "2026"
+   "name": "Modern Missamma",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt52803314/img",
+   "background": "https://images.metahub.space/background/medium/tt52803314/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt52803314",
+    "hasScheduledVideos": false
+   }
   },
   {
    "id": "tt46065968",
@@ -87,19 +87,26 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "tt47656914",
+   "id": "tt33044571",
+   "imdb_id": "tt33044571",
    "type": "movie",
-   "name": "Killer",
-   "description": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
-   "releaseInfo": "2026"
+   "name": "Aakasamlo Oka Tara",
+   "releaseInfo": "2026",
+   "poster": "https://images.metahub.space/poster/small/tt33044571/img",
+   "background": "https://images.metahub.space/background/medium/tt33044571/img",
+   "links": [],
+   "behaviorHints": {
+    "defaultVideoId": "tt33044571",
+    "hasScheduledVideos": false
+   }
   },
   {
-   "id": "tt33321821",
+   "id": "tt27811608",
    "type": "movie",
-   "name": "Tu Hai Meri Kiran",
-   "poster": "https://live.metahub.space/poster/small/tt33321821/img",
-   "background": "https://live.metahub.space/background/medium/tt33321821/img",
-   "description": "What starts as a real connection for her turns into his all-consuming obsession. As love darkens, the boundary between devotion and danger fades.",
+   "name": "Nakhrewaalii",
+   "poster": "https://live.metahub.space/poster/small/tt27811608/img",
+   "background": "https://live.metahub.space/background/medium/tt27811608/img",
+   "description": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
    "releaseInfo": "2026"
   },
   {
