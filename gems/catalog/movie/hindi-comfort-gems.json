@@ -1,6 +1,33 @@
 {
  "metas": [
   {
+   "id": "tt3863552",
+   "type": "movie",
+   "name": "Bajrangi Bhaijaan",
+   "poster": "https://images.metahub.space/poster/small/tt3863552/img",
+   "background": "https://images.metahub.space/background/medium/tt3863552/img",
+   "description": "An Indian man with a magnanimous heart takes a young mute Pakistani girl back to her homeland to reunite her with her family.",
+   "releaseInfo": "2015"
+  },
+  {
+   "id": "tt0367110",
+   "type": "movie",
+   "name": "Swades",
+   "poster": "https://images.metahub.space/poster/small/tt0367110/img",
+   "background": "https://images.metahub.space/background/medium/tt0367110/img",
+   "description": "A successful Indian scientist returns to an Indian village to take his nanny to America with him and in the process rediscovers his roots.",
+   "releaseInfo": "2004"
+  },
+  {
+   "id": "tt0248126",
+   "type": "movie",
+   "name": "Kabhi Khushi Kabhie Gham...",
+   "poster": "https://images.metahub.space/poster/small/tt0248126/img",
+   "background": "https://images.metahub.space/background/medium/tt0248126/img",
+   "description": "After marrying a poor woman, rich Rahul is disowned by his father and moves to London to build a new life. Years later, his now-grown younger brother Rohan embarks on a mission to bring Rahul back home and reunite the family.",
+   "releaseInfo": "2001"
+  },
+  {
    "id": "tt0378072",
    "type": "movie",
    "name": "Hum Tum",
@@ -152,33 +179,6 @@
    "background": "https://images.metahub.space/background/medium/tt2338151/img",
    "description": "An alien on Earth loses the only device he can use to communicate with his spaceship. His innocent nature and child-like questions force the country to evaluate the impact of religious views on people.",
    "releaseInfo": "2014"
-  },
-  {
-   "id": "tt1324059",
-   "type": "movie",
-   "name": "Wake Up Sid",
-   "poster": "https://images.metahub.space/poster/small/tt1324059/img",
-   "background": "https://images.metahub.space/background/medium/tt1324059/img",
-   "description": "The story of a lazy Mumbai college student who does absolutely nothing, with a turn of events will Sid realize his potential in this world and become a success in the fast-paced life of Mumbai.",
-   "releaseInfo": "2009"
-  },
-  {
-   "id": "tt0347473",
-   "type": "movie",
-   "name": "Main Hoon Na",
-   "poster": "https://images.metahub.space/poster/small/tt0347473/img",
-   "background": "https://images.metahub.space/background/medium/tt0347473/img",
-   "description": "An army major goes undercover as a college student. His mission is both professional and personal: to protect his general's daughter from a radical militant, and to find his estranged half-brother.",
-   "releaseInfo": "2004"
-  },
-  {
-   "id": "tt1024943",
-   "type": "movie",
-   "name": "Om Shanti Om",
-   "poster": "https://images.metahub.space/poster/small/tt1024943/img",
-   "background": "https://images.metahub.space/background/medium/tt1024943/img",
-   "description": "A struggling junior artist dies trying to save his dream girl, only to be reborn as a superstar. 30 years later, he returns with style, stardom, and revenge to expose the killer.",
-   "releaseInfo": "2007"
   }
  ]
 }
